@@ -154,7 +154,7 @@ a{color:inherit}
 .bubble-close:hover{background:#FFE9A8}
 
 /* ---------- KPI ---------- */
-.kpis{display:grid;grid-template-columns:repeat(5,1fr);gap:12px;margin:16px 0 14px}
+.kpis{display:grid;grid-template-columns:repeat(6,1fr);gap:12px;margin:16px 0 14px}
 .kpi{
   text-align:left;border:1px solid var(--line);border-radius:18px;background:var(--card);
   padding:14px 15px 13px;box-shadow:var(--shadow-s);position:relative;overflow:hidden;
@@ -509,7 +509,7 @@ body.no-scroll{overflow:hidden}
       </div>
     </div>
     <div class="top-right">
-      <span class="pill"><span class="dot" aria-hidden="true"></span>기준 12/1 13:10</span>
+      <span class="pill"><span class="dot" aria-hidden="true"></span>기준 12/1 13:15</span>
     </div>
   </header>
 
@@ -565,7 +565,7 @@ body.no-scroll{overflow:hidden}
           <li><b>09:00</b><span>인천 청약 — 첫 확인, 접수 중 3건 (LH 행복주택 12/1~3)</span></li>
           <li><b>10:00</b><span>네이버페이 클릭 +61원, 잔액 3,701원</span></li>
           <li><b>10:30</b><span>쿠팡체험단 확인 — 미선정 (2주 주기)</span></li>
-          <li><b>13:00</b><span>경품 이벤트 — 첫 탐색 진행 중, 마감 임박 순</span></li>
+          <li><b>13:00</b><span>경품 이벤트 — 5건 응모 완료, 첫 발표 12/2</span></li>
           <li><b>16:30</b><span>KB 장마감 — 오늘 16:30 예정</span></li>
           <li><b>매 1시간</b><span>사람인 새 공고 — (주)큐엠 · 정목가구(주) 2건</span></li>
         </ul>
@@ -608,6 +608,13 @@ body.no-scroll{overflow:hidden}
       <span class="kpi-sub">오늘 +61원 적립</span>
       <span class="kpi-foot">이벤트 60원 · 클릭 1원</span>
     </button>
+    <button class="kpi" data-cat="gift" data-goto="sec-gift">
+      <span class="kpi-ico" aria-hidden="true">🎁</span>
+      <span class="kpi-lbl">경품 응모</span>
+      <span class="kpi-val">5<small>건</small></span>
+      <span class="kpi-sub">오늘 13:00 · 5건 응모 완료</span>
+      <span class="kpi-foot">첫 발표 12/2(수) 여성인권진흥원</span>
+    </button>
     <button class="kpi" data-cat="weather" data-goto="sec-weather">
       <span class="kpi-ico" aria-hidden="true">☀️</span>
       <span class="kpi-lbl">인천 서해구 날씨</span>
@@ -625,7 +632,7 @@ body.no-scroll{overflow:hidden}
       <button class="tab" role="tab" aria-selected="false" data-filter="housing">🏠 청약 <span class="cnt">3</span></button>
       <button class="tab" role="tab" aria-selected="false" data-filter="parcel">📦 택배·쿠팡 <span class="cnt">3</span></button>
       <button class="tab" role="tab" aria-selected="false" data-filter="points">🪙 포인트·증시 <span class="cnt">2</span></button>
-      <button class="tab" role="tab" aria-selected="false" data-filter="gift">🎁 경품 <span class="cnt">3</span></button>
+      <button class="tab" role="tab" aria-selected="false" data-filter="gift">🎁 경품 <span class="cnt">5</span></button>
       <button class="tab" role="tab" aria-selected="false" data-filter="weather">☀️ 날씨·관심사 <span class="cnt">3</span></button>
     </div>
     <div class="search" id="search">
@@ -677,8 +684,8 @@ body.no-scroll{overflow:hidden}
         <li class="tl-item" data-cat="gift">
           <time>13:00</time>
           <h3>공공·대기업 경품 응모</h3>
-          <p>마감 임박 순 · 생활가전 · 상품권 · 기프티콘</p>
-          <span class="state auto">● 13:00 진행 중</span>
+          <p>5건 응모 완료 · 상품권 1만원권 · 커피·음료 교환권</p>
+          <span class="state">✓ 5건 완료</span>
         </li>
         <li class="tl-item" data-cat="points">
           <time>16:30</time>
@@ -1191,7 +1198,7 @@ body.no-scroll{overflow:hidden}
         <span class="ico gift" aria-hidden="true">🎁</span>
         <div>
           <h2 id="h-gift">경품 · 이벤트</h2>
-          <p>매일 13:00 공공기관·대기업 설문·퀴즈 이벤트를 확인하고 응모해요 · 오늘 13:00 첫 탐색 진행 중</p>
+          <p>매일 13:00 공공기관·대기업 설문·퀴즈 이벤트를 확인하고 응모해요 · 오늘 5건 응모 완료</p>
         </div>
       </div>
       <div class="sec-tools">
@@ -1212,9 +1219,9 @@ body.no-scroll{overflow:hidden}
       <div class="panes" style="margin-bottom:10px">
         <div class="pane s-item">
           <h4>📅 지금 상태</h4>
-          <div class="big">12/1 <small>13:00</small></div>
-          <p>오늘 첫 탐색이 13:00에 진행 중이에요. 마감이 가까운 이벤트부터 정리하고 있어요.</p>
-          <p style="color:#A5740A">당첨 발표일도 같이 적어 두고, 발표일이 지나면 당첨 여부를 확인해요.</p>
+          <div class="big">5<small>건 응모 완료</small></div>
+          <p>오늘 13:00 첫 탐색에서 마감이 급한 5건을 응모했어요. 개인정보는 경품 발송용 연락처만 냈어요.</p>
+          <p style="color:#A5740A">첫 발표는 12/2(수) 여성인권진흥원이에요. 발표일이 지나면 당첨 여부를 확인해 알려드릴게요.</p>
         </div>
         <div class="pane s-item">
           <h4>🎯 응모 기준</h4>
@@ -1226,10 +1233,91 @@ body.no-scroll{overflow:hidden}
         </div>
       </div>
 
-      <div class="empty s-item">
-        <strong>아직 응모한 이벤트가 없어요</strong>
-        <span>오늘 13:00 첫 탐색이 진행 중이에요. 응모가 끝나면 이벤트명·마감일·당첨 발표일과 함께 여기에 쌓아 둘게요.</span>
-      </div>
+      <details class="grp" open>
+        <summary>오늘 응모한 이벤트 <span class="cnt">5</span></summary>
+        <div class="grp-body">
+          <p style="font-size:11.5px;color:var(--ink3);margin-bottom:9px">당첨 발표가 빠른 순서예요. 발표일이 지나면 당첨 여부를 확인해 알려드릴게요.</p>
+          <div class="jobs">
+
+            <article class="job s-item">
+              <div class="job-top">
+                <div>
+                  <h3>한국여성인권진흥원</h3>
+                  <p class="role">2026년 여성폭력방지 정책 홍보 인지도 조사</p>
+                </div>
+                <span class="tag fit">발표 12/2</span>
+              </div>
+              <p class="job-meta">
+                <span>🎁 음료 교환권 50명</span>
+                <span>🗓 마감 12/1</span>
+              </p>
+              <p class="job-foot"><span class="chip ok">응모 완료</span><span>설문 제출 후 응모 폼(휴대폰)까지 접수</span></p>
+            </article>
+
+            <article class="job s-item">
+              <div class="job-top">
+                <div>
+                  <h3>강원권 미세먼지연구·관리센터</h3>
+                  <p class="role">제8차 미세먼지 계절관리제 OX퀴즈 온라인 캠페인</p>
+                </div>
+                <span class="tag fit">발표 12/4</span>
+              </div>
+              <p class="job-meta">
+                <span>🎁 모바일 커피 쿠폰 100명</span>
+                <span>🗓 마감 12/2</span>
+              </p>
+              <p class="job-foot"><span class="chip ok">응모 완료</span><span>5·6·7번 O/X 문항 모두 제출</span></p>
+            </article>
+
+            <article class="job s-item">
+              <div class="job-top">
+                <div>
+                  <h3>광주 광산구 지속가능일자리특구추진단</h3>
+                  <p class="role">지속가능한 일자리? 정답을 맞혀봐! 시민참여 정책 퀴즈</p>
+                </div>
+                <span class="tag fit">발표 12/8</span>
+              </div>
+              <p class="job-meta">
+                <span>🎁 1만원 모바일 교환권 200명</span>
+                <span>🗓 마감 12/2</span>
+              </p>
+              <p class="job-foot"><span class="chip ok">응모 완료</span><span>정책 퀴즈 전 문항 정답으로 제출</span></p>
+            </article>
+
+            <article class="job s-item">
+              <div class="job-top">
+                <div>
+                  <h3>옥천군</h3>
+                  <p class="role">옥천 관광브랜드 개발을 위한 의견 수렴</p>
+                </div>
+                <span class="tag fit">발표 12/8</span>
+              </div>
+              <p class="job-meta">
+                <span>🎁 아메리카노 교환권 200명</span>
+                <span>🗓 마감 12/1 23:30</span>
+              </p>
+              <p class="job-foot"><span class="chip ok">응모 완료</span><span>의견 문항 제출 · 연락처만 입력</span></p>
+            </article>
+
+            <article class="job s-item">
+              <div class="job-top">
+                <div>
+                  <h3>광진구시설관리공단</h3>
+                  <p class="role">2026년 광진구시설관리공단 기관 인지도 조사</p>
+                </div>
+                <span class="tag warn">발표 미공개</span>
+              </div>
+              <p class="job-meta">
+                <span>🎁 신세계 상품권 1만원 50명</span>
+                <span>🗓 마감 12/1</span>
+              </p>
+              <p class="job-foot"><span class="chip ok">응모 완료</span><span>설문 제출 · 당첨자는 개별 연락</span></p>
+            </article>
+
+          </div>
+          <p style="font-size:11.8px;color:var(--ink2);margin-top:10px;line-height:1.5">내일 13:00에는 <b>경기도청 경기도뉴스포털 만족도 조사</b>(12/4 마감 · 네이버페이 5천원 400명)부터 응모할게요.</p>
+        </div>
+      </details>
 
       <details class="grp" style="margin-top:10px">
         <summary>응모할 때 적어 두는 것 <span class="cnt">3</span></summary>
@@ -1257,11 +1345,12 @@ body.no-scroll{overflow:hidden}
       <div class="checklist-wrap">
         <div class="checklist-top">
           <h4>✓ 오늘 볼 일</h4>
-          <span class="check-progress">0/2</span>
+          <span class="check-progress">0/3</span>
         </div>
         <ul class="checklist" data-store="gift">
-          <li><label><input type="checkbox" data-key="g1"><span>갖고 싶은 경품 1순위 정하기 (기프티콘 · 상품권 · 생활가전)</span></label></li>
-          <li><label><input type="checkbox" data-key="g2"><span>경품 받을 연락처와 주소 정해 두기</span></label></li>
+          <li><label><input type="checkbox" data-key="g3"><span>12/2(수) 한국여성인권진흥원 발표 확인 — 음료 교환권 50명</span></label></li>
+          <li><label><input type="checkbox" data-key="g4"><span>12/4(금) 강원권 미세먼지 퀴즈 발표 확인 — 모바일 커피 쿠폰 100명</span></label></li>
+          <li><label><input type="checkbox" data-key="g5"><span>12/8(화) 광산구 · 옥천 발표 확인 — 1만원권 · 아메리카노</span></label></li>
         </ul>
       </div>
 
