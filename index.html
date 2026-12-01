@@ -449,6 +449,48 @@ body.no-scroll{overflow:hidden}
   .modal-card{padding:18px 16px 20px;border-radius:18px}
   .tl-item{flex:0 0 164px;min-width:164px}
 }
+/* ---------- top alerts : 학원비 결제 (최상단 고정 알림) ---------- */
+.alerts{display:grid;gap:10px;margin:0 2px 16px}
+.alert{
+  position:relative;display:flex;align-items:flex-start;gap:12px;
+  padding:14px 15px;border-radius:18px;border:1px solid #F4C24A;
+  background:linear-gradient(135deg,#FFFAE6 0%,#FFEDBC 100%);
+  box-shadow:0 10px 26px rgba(216,158,28,.18);
+}
+.alert.is-soon{border-color:#EAD7BB;background:linear-gradient(135deg,#FFFDF8 0%,#FFF5E6 100%);box-shadow:var(--shadow-s)}
+.alert-ico{
+  flex:none;width:42px;height:42px;border-radius:14px;display:grid;place-items:center;
+  font-size:21px;line-height:1;background:#FFFFFF;border:1px solid #F6E2A6;box-shadow:var(--shadow-s)
+}
+.alert.is-soon .alert-ico{border-color:var(--line2)}
+.alert-main{flex:1;min-width:0}
+.alert-top{display:flex;align-items:center;gap:7px;flex-wrap:wrap;margin-bottom:3px}
+.alert-flag{font-size:10.5px;font-weight:900;letter-spacing:.02em;color:#FFFFFF;background:#E5602B;border-radius:999px;padding:2px 8px;white-space:nowrap}
+.alert.is-soon .alert-flag{background:#7C5CD6}
+.alert-when{font-size:11.5px;font-weight:800;color:#B27A0A;font-variant-numeric:tabular-nums}
+.alert.is-soon .alert-when{color:var(--ink3)}
+.alert h2{font-size:14.5px;letter-spacing:-.02em;line-height:1.3}
+.alert-sub{
+  display:inline-block;font-size:11.5px;font-weight:800;color:#5B3FB0;
+  background:#F0EBFE;border:1px solid #DCD1FA;border-radius:8px;padding:1px 7px;margin-left:3px;vertical-align:2px
+}
+.alert-times{display:flex;align-items:center;gap:6px;flex-wrap:wrap;margin-top:7px}
+.alert-times .t{
+  font-size:14px;font-weight:900;color:#7A4E05;background:#FFFFFF;border:1px solid #F1DFC4;
+  border-radius:10px;padding:2px 9px;font-variant-numeric:tabular-nums;box-shadow:0 1px 0 rgba(148,108,58,.06)
+}
+.alert-times .sep{color:#D9BE8E;font-weight:900;font-size:12px}
+.alert-note{margin-top:6px;font-size:11.5px;color:var(--ink2);display:flex;align-items:center;gap:5px;line-height:1.45}
+.alert-note b{color:#B26A00;font-weight:800}
+@media (min-width:720px){.alerts{grid-template-columns:1fr 1fr}}
+@media (max-width:560px){
+  .alert{padding:12px 13px;gap:10px;border-radius:16px}
+  .alert-ico{width:38px;height:38px;font-size:19px;border-radius:12px}
+  .alert h2{font-size:13.8px}
+  .alert-times .t{font-size:13px;padding:2px 8px}
+  .alert-note{font-size:11px}
+}
+
 @media (prefers-reduced-motion:reduce){
   *{animation-duration:.001s !important;transition-duration:.001s !important}
 }
@@ -470,6 +512,35 @@ body.no-scroll{overflow:hidden}
       <span class="pill"><span class="dot" aria-hidden="true"></span>기준 11/30 23:50</span>
     </div>
   </header>
+
+  <!-- ================= TOP ALERTS : 학원비 결제 ================= -->
+  <section class="alerts" aria-label="학원비 결제 알림">
+    <article class="alert is-today">
+      <span class="alert-ico" aria-hidden="true">🥋</span>
+      <div class="alert-main">
+        <div class="alert-top">
+          <span class="alert-flag">오늘 결제</span>
+          <span class="alert-when">12/1 (화)</span>
+        </div>
+        <h2>태권도 학원비 결제</h2>
+        <p class="alert-times"><span class="t">18:00</span><span class="sep">·</span><span class="t">18:30</span></p>
+        <p class="alert-note">⏰ 미확인 시 <b>18:35 · 18:40</b>에 한 번 더 알려드려요</p>
+      </div>
+    </article>
+    <article class="alert is-soon">
+      <span class="alert-ico" aria-hidden="true">⚽</span>
+      <div class="alert-main">
+        <div class="alert-top">
+          <span class="alert-flag">12/7 (월)</span>
+          <span class="alert-when">아침 3회 알림</span>
+        </div>
+        <h2>축구 학원비 결제<span class="alert-sub">이음카드 보내기</span></h2>
+        <p class="alert-times"><span class="t">07:00</span><span class="sep">·</span><span class="t">07:30</span><span class="sep">·</span><span class="t">07:50</span></p>
+        <p class="alert-note">💳 이음카드로 보내는 날 · 미확인 시 다음 시간에 다시 알려드려요</p>
+      </div>
+    </article>
+  </section>
+
 
   <!-- ================= HERO : 방 ================= -->
   <section class="hero card" aria-label="띤띤의 방">
