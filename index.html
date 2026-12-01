@@ -586,7 +586,7 @@ body.no-scroll{overflow:hidden}
         <span class="trip-ico" aria-hidden="true">🧳</span>
         <div>
           <h2 id="h-trip-pack">🧳 일본 여행 짐 체크리스트 <span class="trip-when">12/4~12/6</span></h2>
-          <p>오사카 입국 → 도쿄 출국 · 3인 가족 · <b data-dday>출국까지 2일</b></p>
+          <p>오사카 입국 → 도쿄 출국 · 3인 가족 · <b data-dday>12/4(금) 07:15 인천공항 T2 출발</b></p>
         </div>
       </div>
       <div class="trip-status">
@@ -2249,8 +2249,8 @@ body.no-scroll{overflow:hidden}
     var toStart = Math.round((start.getTime() - today.getTime()) / 86400000);
     var toEnd = Math.round((end.getTime() - today.getTime()) / 86400000);
     var label;
-    if (toStart > 0) label = "출국까지 " + toStart + "일";
-    else if (toStart === 0) label = "오늘 출발!";
+    if (toStart > 0) label = "출국까지 " + toStart + "일 · 12/4 07:15 인천공항 T2";
+    else if (toStart === 0) label = "오늘 출발 · 07:15 인천공항 T2";
     else if (toEnd >= 0) label = "여행 중 · 12/6 도쿄에서 출국";
     else label = "여행 마침";
     ddayEl.textContent = label;
