@@ -495,6 +495,43 @@ body.no-scroll{overflow:hidden}
   *{animation-duration:.001s !important;transition-duration:.001s !important}
 }
 
+/* ---------- 일본 여행 짐 체크리스트 ---------- */
+.trip-card{margin:16px 0;overflow:hidden;border:1px solid #F2D9A6;background:linear-gradient(180deg,#FFFCF3 0%,#FFF7E6 100%)}
+.trip-head{display:flex;align-items:flex-start;justify-content:space-between;gap:10px 14px;flex-wrap:wrap;padding:16px 18px 14px;border-bottom:1px dashed #F0DDB8}
+.trip-title{display:flex;align-items:center;gap:12px;min-width:0}
+.trip-ico{flex:none;width:44px;height:44px;border-radius:15px;display:grid;place-items:center;font-size:22px;line-height:1;background:linear-gradient(150deg,#FFE383,#FFC12E);box-shadow:0 8px 18px rgba(255,185,40,.32), inset 0 -2px 0 rgba(0,0,0,.05)}
+.trip-title h2{font-size:17.5px;letter-spacing:-.02em;display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.trip-when{font-size:11.5px;font-weight:800;color:#7A4E05;background:#FFF3CC;border:1px solid #F2D590;border-radius:999px;padding:1px 8px}
+.trip-title p{font-size:12px;color:var(--ink2);margin-top:3px}
+.trip-title p b{color:#B26A00;font-weight:800}
+.trip-status{display:flex;align-items:center;gap:7px;flex-wrap:wrap}
+.trip-count{font-size:13px;font-weight:900;color:#7A4E05;background:#FFF3CC;border:1px solid #F2D590;border-radius:999px;padding:7px 13px;font-variant-numeric:tabular-nums;white-space:nowrap}
+.trip-count.is-done{background:#E9F7F1;border-color:#BFE7D5;color:#2C7C5D}
+.trip-reset{border:1px solid var(--line2);background:#FFFDF6;color:var(--ink2);border-radius:999px;padding:7px 12px;font-size:12px;font-weight:800;white-space:nowrap;transition:.16s}
+.trip-reset:hover{background:#FFF4DE;border-color:#E9C88C}
+.trip-reset:active{transform:scale(.97)}
+.trip-groups{display:grid;grid-template-columns:1fr;gap:10px;padding:12px 14px 2px}
+@media (min-width:780px){.trip-groups{grid-template-columns:1fr 1fr}.trip-groups .pack-grp:last-child{grid-column:1 / -1}}
+.pack-grp{border:1px solid var(--line);border-radius:16px;background:#FFFDF8;padding:8px 10px 8px;transition:background .18s ease,border-color .18s ease}
+.pack-grp h3{font-size:12.5px;color:#8A5A0B;display:flex;align-items:center;gap:6px;padding:4px 2px 2px}
+.pack-grp h3 .n{margin-left:auto;font-size:11px;font-weight:800;color:var(--ink3);font-variant-numeric:tabular-nums;background:#F8EEDC;border-radius:999px;padding:1px 7px}
+.pack-grp.all-done{background:#F6FCF9;border-color:#CFEBDE}
+.pack-grp.all-done h3 .n{background:#DDF3E8;color:#2C7C5D}
+.pack-list{list-style:none;padding:0;margin:2px 0 0;display:grid}
+.pack-list li+li{border-top:1px dashed #F3E6CF}
+.pack-list label{display:flex;align-items:flex-start;gap:11px;padding:11px 4px;font-size:14px;line-height:1.42;color:var(--ink);cursor:pointer;-webkit-tap-highlight-color:transparent;touch-action:manipulation;min-height:44px}
+.pack-list label:active{background:#FFF6E0;border-radius:10px}
+.pack-list input{flex:none;width:22px;height:22px;margin:0;accent-color:#FFC12E;cursor:pointer;transform:translateY(1px)}
+.pack-list input:checked ~ .txt{color:var(--ink3);text-decoration:line-through;text-decoration-color:#CDB898}
+.pack-hint{margin:6px 14px 14px;padding:10px 12px;border-radius:12px;background:#FFF8E8;border:1px dashed #F0D9A8;font-size:11.5px;color:var(--ink2);line-height:1.6}
+.pack-hint b{color:#B26A00}
+@media (max-width:560px){
+  .trip-head{padding:14px 14px 12px}
+  .trip-title h2{font-size:16px}
+  .trip-groups{padding:10px 10px 0}
+  .pack-list label{font-size:13.8px;padding:12px 3px}
+  .pack-hint{margin:4px 10px 12px}
+}
 </style>
 </head>
 <body>
@@ -539,6 +576,82 @@ body.no-scroll{overflow:hidden}
         <p class="alert-note">💳 이음카드로 보내는 날 · 미확인 시 다음 시간에 다시 알려드려요</p>
       </div>
     </article>
+  </section>
+
+
+  <!-- ================= 일본 여행 짐 체크리스트 ================= -->
+  <section class="card trip-card" id="trip-pack" aria-labelledby="h-trip-pack">
+    <div class="trip-head">
+      <div class="trip-title">
+        <span class="trip-ico" aria-hidden="true">🧳</span>
+        <div>
+          <h2 id="h-trip-pack">🧳 일본 여행 짐 체크리스트 <span class="trip-when">12/4~12/6</span></h2>
+          <p>오사카 입국 → 도쿄 출국 · 3인 가족 · <b data-dday>출국까지 2일</b></p>
+        </div>
+      </div>
+      <div class="trip-status">
+        <span class="trip-count" aria-live="polite">0 / 22 완료</span>
+        <button type="button" class="trip-reset" aria-label="체크 상태 초기화">체크 초기화</button>
+      </div>
+    </div>
+
+    <div class="trip-groups">
+
+      <div class="pack-grp">
+        <h3><span aria-hidden="true">🛂</span> 서류 · 귀중품 <span class="n">0/5</span></h3>
+        <ul class="pack-list">
+          <li><label><input type="checkbox" data-key="doc1"><span class="txt">여권 — 3인 전원 유효기간 확인</span></label></li>
+          <li><label><input type="checkbox" data-key="doc2"><span class="txt">호텔·항공 예약서 — 오프라인으로도 열리게 저장</span></label></li>
+          <li><label><input type="checkbox" data-key="doc3"><span class="txt">복대 — 여권·현금 보관</span></label></li>
+          <li><label><input type="checkbox" data-key="doc4"><span class="txt">볼펜 — 입국신고서·세관신고서용</span></label></li>
+          <li><label><input type="checkbox" data-key="doc5"><span class="txt">엔화 현금 · 해외결제 카드 · 동전지갑</span></label></li>
+        </ul>
+      </div>
+
+      <div class="pack-grp">
+        <h3><span aria-hidden="true">👕</span> 의류 · 가방 <span class="n">0/6</span></h3>
+        <ul class="pack-list">
+          <li><label><input type="checkbox" data-key="clo1"><span class="txt">여벌옷 — 2박 3일, 얇은 이너+니트</span></label></li>
+          <li><label><input type="checkbox" data-key="clo2"><span class="txt">잠옷</span></label></li>
+          <li><label><input type="checkbox" data-key="clo3"><span class="txt">속옷 · 양말</span></label></li>
+          <li><label><input type="checkbox" data-key="clo4"><span class="txt">모자</span></label></li>
+          <li><label><input type="checkbox" data-key="clo5"><span class="txt">백팩 — 기내용</span></label></li>
+          <li><label><input type="checkbox" data-key="clo6"><span class="txt">접이식 보조가방 — 짐 늘어날 때</span></label></li>
+        </ul>
+      </div>
+
+      <div class="pack-grp">
+        <h3><span aria-hidden="true">🧴</span> 세면 · 건강 <span class="n">0/2</span></h3>
+        <ul class="pack-list">
+          <li><label><input type="checkbox" data-key="hyg1"><span class="txt">세면도구 — 칫솔·치약·스킨</span></label></li>
+          <li><label><input type="checkbox" data-key="hyg2"><span class="txt">비상약 — 상비약·아이 해열제·밴드</span></label></li>
+        </ul>
+      </div>
+
+      <div class="pack-grp">
+        <h3><span aria-hidden="true">🔌</span> 전자 · 아이 용품 <span class="n">0/4</span></h3>
+        <ul class="pack-list">
+          <li><label><input type="checkbox" data-key="ele1"><span class="txt">충전기 — 폰·보조배터리</span></label></li>
+          <li><label><input type="checkbox" data-key="ele2"><span class="txt">보조배터리 — 위탁 불가, 기내 반입 필수!</span></label></li>
+          <li><label><input type="checkbox" data-key="ele3"><span class="txt">일본 110V 어댑터 — 돼지코</span></label></li>
+          <li><label><input type="checkbox" data-key="ele4"><span class="txt">아이 놀이가방 — 기내용</span></label></li>
+        </ul>
+      </div>
+
+      <div class="pack-grp">
+        <h3><span aria-hidden="true">✈️</span> 이번 일정 맞춤 <span class="n">0/5</span></h3>
+        <ul class="pack-list">
+          <li><label><input type="checkbox" data-key="trip1"><span class="txt">이삭토스트 소스 면세점 주문 — 출국 3시간 전(12/4 04:15)까지</span></label></li>
+          <li><label><input type="checkbox" data-key="trip2"><span class="txt">접이식 우산 — 토·일 비 예보</span></label></li>
+          <li><label><input type="checkbox" data-key="trip3"><span class="txt">일본 eSIM 설치·활성화 확인 — 3일 무제한</span></label></li>
+          <li><label><input type="checkbox" data-key="trip4"><span class="txt">라피트·신칸센·커비카페 예약 확인 — QR 미리 열어두기</span></label></li>
+          <li><label><input type="checkbox" data-key="trip5"><span class="txt">물티슈 · 휴대용 휴지</span></label></li>
+        </ul>
+      </div>
+
+    </div>
+
+    <p class="pack-hint">💡 <b>이삭토스트 소스</b>는 출국 3시간 전까지 신세계 인터넷면세점에서 주문하면 인천공항 2터미널 24시간 인도장에서 받아요. 라피트 QR은 스크린샷이 안 되니 앱에서 다크모드를 끄고 열어 두세요. 체크한 내용은 이 기기에 저장돼서 앱을 다시 열어도 그대로예요.</p>
   </section>
 
 
@@ -2059,6 +2172,92 @@ body.no-scroll{overflow:hidden}
   applyFilter();
 })();
 
+</script>
+<script>
+/* 일본 여행 짐 체크리스트 — 체크 상태를 localStorage에 저장 */
+(function () {
+  "use strict";
+  var card = document.getElementById("trip-pack");
+  if (!card) return;
+
+  var KEY = "hyejin-dashboard-trip-pack-2026-12";
+  var boxes = Array.prototype.slice.call(card.querySelectorAll('input[type="checkbox"]'));
+  var groups = Array.prototype.slice.call(card.querySelectorAll(".pack-grp"));
+  var countEl = card.querySelector(".trip-count");
+  var resetBtn = card.querySelector(".trip-reset");
+
+  function load() {
+    try {
+      return JSON.parse(window.localStorage.getItem(KEY) || "{}") || {};
+    } catch (e) {
+      return {};
+    }
+  }
+
+  function save(map) {
+    try {
+      window.localStorage.setItem(KEY, JSON.stringify(map));
+    } catch (e) { /* 저장이 막힌 환경에서는 화면 상태만 유지 */ }
+  }
+
+  function paint() {
+    var done = 0;
+    groups.forEach(function (g) {
+      var gb = Array.prototype.slice.call(g.querySelectorAll('input[type="checkbox"]'));
+      var gd = 0;
+      gb.forEach(function (b) { if (b.checked) gd++; });
+      var badge = g.querySelector(".n");
+      if (badge) badge.textContent = gd + "/" + gb.length;
+      if (gb.length > 0 && gd === gb.length) g.classList.add("all-done");
+      else g.classList.remove("all-done");
+      done += gd;
+    });
+    if (countEl) {
+      countEl.textContent = done + " / " + boxes.length + " 완료";
+      if (boxes.length > 0 && done === boxes.length) countEl.classList.add("is-done");
+      else countEl.classList.remove("is-done");
+    }
+  }
+
+  var saved = load();
+  boxes.forEach(function (b) {
+    var key = b.getAttribute("data-key") || "";
+    if (saved[key]) b.checked = true;
+    b.addEventListener("change", function () {
+      var map = load();
+      map[key] = b.checked;
+      save(map);
+      paint();
+    });
+  });
+
+  if (resetBtn) {
+    resetBtn.addEventListener("click", function () {
+      if (!window.confirm("체크한 내용을 모두 지울까요?")) return;
+      boxes.forEach(function (b) { b.checked = false; });
+      save({});
+      paint();
+    });
+  }
+
+  var ddayEl = card.querySelector("[data-dday]");
+  if (ddayEl) {
+    var now = new Date();
+    var today = new Date(now.getFullYear(), now.getMonth(), now.getDate());
+    var start = new Date(2026, 11, 4);
+    var end = new Date(2026, 11, 6);
+    var toStart = Math.round((start.getTime() - today.getTime()) / 86400000);
+    var toEnd = Math.round((end.getTime() - today.getTime()) / 86400000);
+    var label;
+    if (toStart > 0) label = "출국까지 " + toStart + "일";
+    else if (toStart === 0) label = "오늘 출발!";
+    else if (toEnd >= 0) label = "여행 중 · 12/6 도쿄에서 출국";
+    else label = "여행 마침";
+    ddayEl.textContent = label;
+  }
+
+  paint();
+})();
 </script>
 </body>
 </html>
