@@ -15,7 +15,7 @@
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="default">
 <title>나의 하루 · 띤띤 대시보드</title>
-<meta name="description" content="내가 맡긴 일을 한눈에 — 채용, 청약, 택배·쿠팡, 포인트·증시, 경품, 날씨·관심사 (2026-12-03 11:52 기준)">
+<meta name="description" content="내가 맡긴 일을 한눈에 — 채용, 청약, 택배·쿠팡, 포인트·증시, 경품, 날씨·관심사 (2026-12-03 11:58 기준)">
 <style>
 :root{
   --bg:#FFF7EA; --card:#FFFDF8; --ink:#3A2C20; --ink2:#6E5747; --ink3:#A18C77;
@@ -526,6 +526,9 @@ body.no-scroll{overflow:hidden}
 .pack-list input:checked ~ .txt{color:var(--ink3);text-decoration:line-through;text-decoration-color:#CDB898}
 .pack-hint{margin:6px 14px 14px;padding:10px 12px;border-radius:12px;background:#FFF8E8;border:1px dashed #F0D9A8;font-size:11.5px;color:var(--ink2);line-height:1.6}
 .pack-hint b{color:#B26A00}
+.pack-hint.is-wifi{background:#EDF4FF;border:1px solid #BFD6F3;color:#1D3B63}
+.pack-hint.is-wifi b{color:#123C69}
+.pack-hint code,.bul code{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:11px;font-weight:800;color:#0F3A6B;background:#FFF;border:1px solid #C7DBF5;border-radius:6px;padding:1px 6px;white-space:nowrap}
 @media (max-width:560px){
   .trip-head{padding:14px 14px 12px}
   .trip-title h2{font-size:16px}
@@ -547,7 +550,7 @@ body.no-scroll{overflow:hidden}
       </div>
     </div>
     <div class="top-right">
-      <span class="pill"><span class="dot" aria-hidden="true"></span>기준 12/3 11:52</span>
+      <span class="pill"><span class="dot" aria-hidden="true"></span>기준 12/3 11:58</span>
     </div>
   </header>
 
@@ -646,6 +649,10 @@ body.no-scroll{overflow:hidden}
 
     </div>
 
+    <p class="pack-hint is-wifi">📶 <b>귀국 때 세관·면세 확인 전용 와이파이</b> — 도쿄 공항(나리타·하네다) 국제선 <b>출발 로비</b>, <b>수하물 부치기(체크인)·보안검색 전</b>에만 잡혀요.<br>
+      와이파이 이름 <code>Customs_WiFi_For_TaxRefund</code> · 비밀번호 <code>jcustoms</code> — <b>전부 소문자</b>예요(대문자 JCUSTOMS 아님).<br>
+      연결 → Visit Japan Web 로그인 → 리펀드(환급) 절차에서 <b>Confirm</b> → <b>Completed(초록)</b>이면 짐을 부치고, <b>Not Completed(빨강)</b>이면 면세품을 들고 세관 검사장으로 가요. Confirm 전에 와이파이가 끊기면 오류가 나니 그 층을 벗어나지 마세요.<br>
+      나리타는 1터미널 4층 · 2터미널 3층 · 3터미널 2층에서만 잡혀요. (일본 세관·나리타공항 공식 안내 확인 · 12/3)</p>
     <p class="pack-hint">💡 <b>이삭토스트 소스</b>는 출국 3시간 전까지 신세계 인터넷면세점에서 주문하면 인천공항 2터미널 24시간 인도장에서 받아요. 라피트 QR은 스크린샷이 안 되니 앱에서 다크모드를 끄고 열어 두세요. 체크한 내용은 이 기기에 저장돼서 앱을 다시 열어도 그대로예요.</p>
     <p class="pack-hint" style="color:#2C7C5D">✅ <b>모바일 체크인 완료(12/3)</b> — 탑승권을 에어서울 앱에서 오프라인으로도 열리게 저장해 두세요. 12/4 12:10 커비카페 OSAKA 3명 예약(대시보드에서 확인)도 확정돼 있어요.</p>
     <p class="pack-hint" style="color:#2C7C5D">🛫 <b>탑승구 289번</b> — 인천공항 T2 동편이라 셔틀트레인은 타지 않아요. 체크인 카운터 <b>E01~E10</b>, 추천 출국장은 <b>1번 출국장</b>이에요. (12/3 11:48 배정)</p>
@@ -1731,6 +1738,7 @@ body.no-scroll{overflow:hidden}
         <p style="font-size:11.8px;font-weight:800;color:#B07A00;margin:8px 0 0">12/6(일) 도쿄 출국</p>
         <ul class="bul" style="margin-top:2px">
           <li>도쿄에서 출국 — 오후 비 예보라 3단 우산을 챙겨요</li>
+          <li><b>면세 세관 확인</b> 짐 부치기 전에 세관 전용 와이파이 <code>Customs_WiFi_For_TaxRefund</code> / <code>jcustoms</code> 연결 → Visit Japan Web에서 Confirm</li>
         </ul>
         <ul class="bul" style="margin-top:8px">
           <li><b>12/3(목) 20:00</b> 최신 날씨 재확인 예약 — 비 소식 바뀌는지 먼저 짚어 드려요</li>
@@ -2082,6 +2090,7 @@ body.no-scroll{overflow:hidden}
       <li><b>12/5 09:33</b> 신오사카 → 12:03 도쿄 · N700계 3호차 4-D·4-E·5-D, QR 개찰</li>
       <li><b>12/5 15:00</b> 칸데오 호텔 오미야 체크인 → 12/6 11:00 체크아웃 · 트윈룸</li>
       <li><b>12/6(일)</b> 도쿄에서 출국 — 오후 비 예보, 3단 우산</li>
+      <li><b>면세 세관 확인</b> 체크인 전 세관 와이파이 <code>Customs_WiFi_For_TaxRefund</code> / <code>jcustoms</code> (소문자) 연결 → Visit Japan Web 리펀드 절차 Confirm</li>
       <li><b>12/3(목) 20:00</b> 최신 날씨 재확인 예약 — 비 소식 변동 여부와 시간대별 강수확률</li>
       <li><b>탑승게이트 알림</b> T2 RS301 289번 배정(12/3 11:48) — 바뀌면 30분마다 확인해 알려드려요</li>
     </ul>
