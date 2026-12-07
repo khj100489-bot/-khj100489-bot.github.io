@@ -450,92 +450,10 @@ body.no-scroll{overflow:hidden}
   .modal-card{padding:18px 16px 20px;border-radius:18px}
   .tl-item{flex:0 0 164px;min-width:164px}
 }
-/* ---------- top alerts : 학원비 결제 (최상단 고정 알림) ---------- */
-.alerts{display:grid;gap:10px;margin:0 2px 16px}
-.alert{
-  position:relative;display:flex;align-items:flex-start;gap:12px;
-  padding:14px 15px;border-radius:18px;border:1px solid #F4C24A;
-  background:linear-gradient(135deg,#FFFAE6 0%,#FFEDBC 100%);
-  box-shadow:0 10px 26px rgba(216,158,28,.18);
-}
-.alert.is-soon{border-color:#EAD7BB;background:linear-gradient(135deg,#FFFDF8 0%,#FFF5E6 100%);box-shadow:var(--shadow-s)}
-.alert-ico{
-  flex:none;width:42px;height:42px;border-radius:14px;display:grid;place-items:center;
-  font-size:21px;line-height:1;background:#FFFFFF;border:1px solid #F6E2A6;box-shadow:var(--shadow-s)
-}
-.alert.is-soon .alert-ico{border-color:var(--line2)}
-.alert-main{flex:1;min-width:0}
-.alert-top{display:flex;align-items:center;gap:7px;flex-wrap:wrap;margin-bottom:3px}
-.alert-flag{font-size:10.5px;font-weight:900;letter-spacing:.02em;color:#FFFFFF;background:#E5602B;border-radius:999px;padding:2px 8px;white-space:nowrap}
-.alert.is-soon .alert-flag{background:#7C5CD6}
-.alert-when{font-size:11.5px;font-weight:800;color:#B27A0A;font-variant-numeric:tabular-nums}
-.alert.is-soon .alert-when{color:var(--ink3)}
-.alert h2{font-size:14.5px;letter-spacing:-.02em;line-height:1.3}
-.alert-sub{
-  display:inline-block;font-size:11.5px;font-weight:800;color:#5B3FB0;
-  background:#F0EBFE;border:1px solid #DCD1FA;border-radius:8px;padding:1px 7px;margin-left:3px;vertical-align:2px
-}
-.alert-times{display:flex;align-items:center;gap:6px;flex-wrap:wrap;margin-top:7px}
-.alert-times .t{
-  font-size:14px;font-weight:900;color:#7A4E05;background:#FFFFFF;border:1px solid #F1DFC4;
-  border-radius:10px;padding:2px 9px;font-variant-numeric:tabular-nums;box-shadow:0 1px 0 rgba(148,108,58,.06)
-}
-.alert-times .sep{color:#D9BE8E;font-weight:900;font-size:12px}
-.alert-note{margin-top:6px;font-size:11.5px;color:var(--ink2);display:flex;align-items:center;gap:5px;line-height:1.45}
-.alert-note b{color:#B26A00;font-weight:800}
-@media (min-width:720px){.alerts{grid-template-columns:1fr 1fr}}
-@media (max-width:560px){
-  .alert{padding:12px 13px;gap:10px;border-radius:16px}
-  .alert-ico{width:38px;height:38px;font-size:19px;border-radius:12px}
-  .alert h2{font-size:13.8px}
-  .alert-times .t{font-size:13px;padding:2px 8px}
-  .alert-note{font-size:11px}
-}
-
 @media (prefers-reduced-motion:reduce){
   *{animation-duration:.001s !important;transition-duration:.001s !important}
 }
 
-/* ---------- 일본 여행 짐 체크리스트 ---------- */
-.trip-card{margin:16px 0;overflow:hidden;border:1px solid #F2D9A6;background:linear-gradient(180deg,#FFFCF3 0%,#FFF7E6 100%)}
-.trip-head{display:flex;align-items:flex-start;justify-content:space-between;gap:10px 14px;flex-wrap:wrap;padding:16px 18px 14px;border-bottom:1px dashed #F0DDB8}
-.trip-title{display:flex;align-items:center;gap:12px;min-width:0}
-.trip-ico{flex:none;width:44px;height:44px;border-radius:15px;display:grid;place-items:center;font-size:22px;line-height:1;background:linear-gradient(150deg,#FFE383,#FFC12E);box-shadow:0 8px 18px rgba(255,185,40,.32), inset 0 -2px 0 rgba(0,0,0,.05)}
-.trip-title h2{font-size:17.5px;letter-spacing:-.02em;display:flex;align-items:center;gap:8px;flex-wrap:wrap}
-.trip-when{font-size:11.5px;font-weight:800;color:#7A4E05;background:#FFF3CC;border:1px solid #F2D590;border-radius:999px;padding:1px 8px}
-.trip-title p{font-size:12px;color:var(--ink2);margin-top:3px}
-.trip-title p b{color:#B26A00;font-weight:800}
-.trip-status{display:flex;align-items:center;gap:7px;flex-wrap:wrap}
-.trip-count{font-size:13px;font-weight:900;color:#7A4E05;background:#FFF3CC;border:1px solid #F2D590;border-radius:999px;padding:7px 13px;font-variant-numeric:tabular-nums;white-space:nowrap}
-.trip-count.is-done{background:#E9F7F1;border-color:#BFE7D5;color:#2C7C5D}
-.trip-reset{border:1px solid var(--line2);background:#FFFDF6;color:var(--ink2);border-radius:999px;padding:7px 12px;font-size:12px;font-weight:800;white-space:nowrap;transition:.16s}
-.trip-reset:hover{background:#FFF4DE;border-color:#E9C88C}
-.trip-reset:active{transform:scale(.97)}
-.trip-groups{display:grid;grid-template-columns:1fr;gap:10px;padding:12px 14px 2px}
-@media (min-width:780px){.trip-groups{grid-template-columns:1fr 1fr}.trip-groups .pack-grp:last-child{grid-column:1 / -1}}
-.pack-grp{border:1px solid var(--line);border-radius:16px;background:#FFFDF8;padding:8px 10px 8px;transition:background .18s ease,border-color .18s ease}
-.pack-grp h3{font-size:12.5px;color:#8A5A0B;display:flex;align-items:center;gap:6px;padding:4px 2px 2px}
-.pack-grp h3 .n{margin-left:auto;font-size:11px;font-weight:800;color:var(--ink3);font-variant-numeric:tabular-nums;background:#F8EEDC;border-radius:999px;padding:1px 7px}
-.pack-grp.all-done{background:#F6FCF9;border-color:#CFEBDE}
-.pack-grp.all-done h3 .n{background:#DDF3E8;color:#2C7C5D}
-.pack-list{list-style:none;padding:0;margin:2px 0 0;display:grid}
-.pack-list li+li{border-top:1px dashed #F3E6CF}
-.pack-list label{display:flex;align-items:flex-start;gap:11px;padding:11px 4px;font-size:14px;line-height:1.42;color:var(--ink);cursor:pointer;-webkit-tap-highlight-color:transparent;touch-action:manipulation;min-height:44px}
-.pack-list label:active{background:#FFF6E0;border-radius:10px}
-.pack-list input{flex:none;width:22px;height:22px;margin:0;accent-color:#FFC12E;cursor:pointer;transform:translateY(1px)}
-.pack-list input:checked ~ .txt{color:var(--ink3);text-decoration:line-through;text-decoration-color:#CDB898}
-.pack-hint{margin:6px 14px 14px;padding:10px 12px;border-radius:12px;background:#FFF8E8;border:1px dashed #F0D9A8;font-size:11.5px;color:var(--ink2);line-height:1.6}
-.pack-hint b{color:#B26A00}
-.pack-hint.is-wifi{background:#EDF4FF;border:1px solid #BFD6F3;color:#1D3B63}
-.pack-hint.is-wifi b{color:#123C69}
-.pack-hint code,.bul code{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;font-size:11px;font-weight:800;color:#0F3A6B;background:#FFF;border:1px solid #C7DBF5;border-radius:6px;padding:1px 6px;white-space:nowrap}
-@media (max-width:560px){
-  .trip-head{padding:14px 14px 12px}
-  .trip-title h2{font-size:16px}
-  .trip-groups{padding:10px 10px 0}
-  .pack-list label{font-size:13.8px;padding:12px 3px}
-  .pack-hint{margin:4px 10px 12px}
-}
 </style>
 </head>
 <body>
@@ -554,22 +472,6 @@ body.no-scroll{overflow:hidden}
     </div>
   </header>
 
-  <!-- ================= TOP ALERTS : 학원비 결제 ================= -->
-  <section class="alerts" aria-label="학원비 결제 알림">
-    <article class="alert is-soon">
-      <span class="alert-ico" aria-hidden="true">⚽</span>
-      <div class="alert-main">
-        <div class="alert-top">
-          <span class="alert-flag">12/7(월) 결제일</span>
-          <span class="alert-when">아침 알림 3회는 마쳤어요</span>
-        </div>
-        <h2>축구 학원비 결제<span class="alert-sub">이음카드 보내기</span></h2>
-        <p class="alert-times"><span class="t">07:00</span><span class="sep">·</span><span class="t">07:30</span><span class="sep">·</span><span class="t">07:50</span></p>
-        <p class="alert-note">💳 이음카드로 보내셨는지 한 번만 확인해 주세요 · 다음 결제일 아침에 다시 알려드려요</p>
-      </div>
-    </article>
-  </section>
-
   <!-- ================= TODAY : 12/8 챙길 것 ================= -->
   <section class="card" aria-labelledby="h-today" style="margin:14px 0;padding:14px 15px">
     <h2 id="h-today" style="font-size:17px;letter-spacing:-.02em;display:flex;align-items:center;gap:8px;flex-wrap:wrap">🎯 오늘 (12/8 화) 챙길 것 <span style="font-size:11.5px;font-weight:800;color:#7A4E05;background:#FFF3CC;border:1px solid #F2D590;border-radius:999px;padding:1px 8px">07:00 기준</span></h2>
@@ -582,97 +484,6 @@ body.no-scroll{overflow:hidden}
       <li><span aria-hidden="true">💼</span><span><b>채용</b> — 지원은 말씀하신 뒤에만 · <b>오토벨 12/10 10:00</b>, <b>LG전자 12/14 14:00</b> 마감이에요</span></li>
     </ul>
   </section>
-
-  <!-- ================= 일본 여행 짐 체크리스트 ================= -->
-  <section class="card trip-card" id="trip-pack" aria-labelledby="h-trip-pack">
-    <div class="trip-head">
-      <div class="trip-title">
-        <span class="trip-ico" aria-hidden="true">🧳</span>
-        <div>
-          <h2 id="h-trip-pack">🧳 일본 여행 짐 체크리스트 <span class="trip-when">12/4~12/6 · 귀국 완료</span></h2>
-          <p>오사카 입국 → 도쿄 출국 · 3인 가족 · <b data-dday>여행 마침 · 12/6(일) 도쿄에서 귀국 완료</b></p>
-        </div>
-      </div>
-      <div class="trip-status">
-        <span class="trip-count" aria-live="polite">0 / 29 완료</span>
-        <button type="button" class="trip-reset" aria-label="체크 상태 초기화">체크 초기화</button>
-      </div>
-    </div>
-
-    <div class="trip-groups">
-
-      <div class="pack-grp">
-        <h3><span aria-hidden="true">🛂</span> 서류 · 귀중품 <span class="n">0/5</span></h3>
-        <ul class="pack-list">
-          <li><label><input type="checkbox" data-key="doc1"><span class="txt">여권 — 3인 전원 유효기간 확인</span></label></li>
-          <li><label><input type="checkbox" data-key="doc2"><span class="txt">호텔·항공 예약서 — 오프라인으로도 열리게 저장</span></label></li>
-          <li><label><input type="checkbox" data-key="doc3"><span class="txt">복대 — 여권·현금 보관</span></label></li>
-          <li><label><input type="checkbox" data-key="doc4"><span class="txt">볼펜 — 입국신고서·세관신고서용</span></label></li>
-          <li><label><input type="checkbox" data-key="doc5"><span class="txt">엔화 현금 · 해외결제 카드 · 동전지갑</span></label></li>
-        </ul>
-      </div>
-
-      <div class="pack-grp">
-        <h3><span aria-hidden="true">👕</span> 의류 · 가방 <span class="n">0/7</span></h3>
-        <ul class="pack-list">
-          <li><label><input type="checkbox" data-key="clo1"><span class="txt">여벌옷 — 2박 3일, 얇은 이너+니트</span></label></li>
-          <li><label><input type="checkbox" data-key="clo2"><span class="txt">잠옷</span></label></li>
-          <li><label><input type="checkbox" data-key="clo3"><span class="txt">속옷 · 양말</span></label></li>
-          <li><label><input type="checkbox" data-key="clo4"><span class="txt">모자</span></label></li>
-          <li><label><input type="checkbox" data-key="clo5"><span class="txt">백팩 — 기내용</span></label></li>
-          <li><label><input type="checkbox" data-key="clo6"><span class="txt">접이식 보조가방 — 짐 늘어날 때</span></label></li>
-          <li><label><input type="checkbox" data-key="clo7"><span class="txt">머플러 — 새벽 출발·밤 외출 대비</span></label></li>
-        </ul>
-      </div>
-
-      <div class="pack-grp">
-        <h3><span aria-hidden="true">🧴</span> 세면 · 건강 <span class="n">0/3</span></h3>
-        <ul class="pack-list">
-          <li><label><input type="checkbox" data-key="hyg1"><span class="txt">세면도구 — 칫솔·치약·스킨</span></label></li>
-          <li><label><input type="checkbox" data-key="hyg2"><span class="txt">비상약 — 상비약·아이 해열제·밴드</span></label></li>
-          <li><label><input type="checkbox" data-key="hyg3"><span class="txt">화장품 — 기초·선크림·메이크업</span></label></li>
-        </ul>
-      </div>
-
-      <div class="pack-grp">
-        <h3><span aria-hidden="true">🔌</span> 전자 · 아이 용품 <span class="n">0/8</span></h3>
-        <ul class="pack-list">
-          <li><label><input type="checkbox" data-key="ele1"><span class="txt">충전기 — 폰·보조배터리</span></label></li>
-          <li><label><input type="checkbox" data-key="ele2"><span class="txt">보조배터리 — 위탁 불가, 기내 반입 필수!</span></label></li>
-          <li><label><input type="checkbox" data-key="ele3"><span class="txt">일본 110V 어댑터 — 돼지코</span></label></li>
-          <li><label><input type="checkbox" data-key="ele4"><span class="txt">아이 놀이가방 — 기내용</span></label></li>
-          <li><label><input type="checkbox" data-key="ele5"><span class="txt">멀티탭 — 110V 어댑터 1개에 폰·보조배터리 여러 기기 동시 충전</span></label></li>
-          <li><label><input type="checkbox" data-key="ele6"><span class="txt">태블릿 — 비행기·이동 중 아이 영상용 · 충전 케이블</span></label></li>
-          <li><label><input type="checkbox" data-key="ele7"><span class="txt">헤드셋 — 태블릿 연결용 · 아이 기내·이동용</span></label></li>
-          <li><label><input type="checkbox" data-key="ele8"><span class="txt">애플워치 충전기</span></label></li>
-        </ul>
-      </div>
-
-      <div class="pack-grp">
-        <h3><span aria-hidden="true">✈️</span> 이번 일정 맞춤 <span class="n">0/6</span></h3>
-        <ul class="pack-list">
-          <li><label><input type="checkbox" data-key="trip1"><span class="txt">이삭토스트 소스 면세점 주문 — 출국 3시간 전(12/4 04:15)까지</span></label></li>
-          <li><label><input type="checkbox" data-key="trip2"><span class="txt">접이식 우산·3단 우산 — 12/6 오전 오미야·도쿄 비·이슬비</span></label></li>
-          <li><label><input type="checkbox" data-key="trip3"><span class="txt">일본 eSIM 설치·활성화 확인 — 3일 무제한</span></label></li>
-          <li><label><input type="checkbox" data-key="trip4"><span class="txt">라피트·신칸센·커비카페 예약 확인 — QR 미리 열어두기</span></label></li>
-          <li><label><input type="checkbox" data-key="trip5"><span class="txt">물티슈 · 휴대용 휴지</span></label></li>
-          <li><label><input type="checkbox" data-key="trip6"><span class="txt">넷플릭스 영상 다운로드 — 태블릿에 오프라인 저장 · 아이 기내·이동용</span></label></li>
-        </ul>
-      </div>
-
-    </div>
-
-    <p class="pack-hint is-wifi">📶 <b>귀국 때 세관·면세 확인 전용 와이파이</b> — 도쿄 공항(나리타·하네다) 국제선 <b>출발 로비</b>, <b>수하물 부치기(체크인)·보안검색 전</b>에만 잡혀요.<br>
-      와이파이 이름 <code>Customs_WiFi_For_TaxRefund</code> · 비밀번호 <code>jcustoms</code> — <b>전부 소문자</b>예요(대문자 JCUSTOMS 아님).<br>
-      연결 → Visit Japan Web 로그인 → 리펀드(환급) 절차에서 <b>Confirm</b> → <b>Completed(초록)</b>이면 짐을 부치고, <b>Not Completed(빨강)</b>이면 면세품을 들고 세관 검사장으로 가요. Confirm 전에 와이파이가 끊기면 오류가 나니 그 층을 벗어나지 마세요.<br>
-      나리타는 1터미널 4층 · 2터미널 3층 · 3터미널 2층에서만 잡혀요. (일본 세관·나리타공항 공식 안내 확인 · 12/3)</p>
-    <p class="pack-hint">💡 <b>이삭토스트 소스</b>는 출국 3시간 전까지 신세계 인터넷면세점에서 주문하면 인천공항 2터미널 24시간 인도장에서 받아요. 라피트 QR은 스크린샷이 안 되니 앱에서 다크모드를 끄고 열어 두세요. 체크한 내용은 이 기기에 저장돼서 앱을 다시 열어도 그대로예요.</p>
-    <p class="pack-hint" style="color:#2C7C5D">✅ <b>모바일 체크인 완료(12/3)</b> — 탑승권을 에어서울 앱에서 오프라인으로도 열리게 저장해 두세요. 12/4 12:10 커비카페 OSAKA 3명 예약(대시보드에서 확인)도 확정돼 있어요.</p>
-    <p class="pack-hint" style="color:#2C7C5D">🛫 <b>탑승구 287번(12/4 인천 출발)</b> — 286번에서 <b>287번</b>으로 바뀌었어요. 인천공항 T2 동편이라 셔틀트레인은 타지 않아요. 체크인 카운터 <b>E01~E10</b>, 추천 출국장은 <b>1번 출국장</b>이에요. (12/3 19:16 확인)</p>
-    <p class="pack-hint" style="color:#2C7C5D">✅ <b>여행 마침(12/6)</b> — 12/6 도쿄 출국으로 12/4~12/6 오사카·도쿄 일정을 마쳤어요. 체크리스트는 다음에 또 쓰도록 그대로 두었어요.</p>
-    <p class="pack-hint" style="color:#2C7C5D">🎫 <b>사이타마 철도박물관(12/6) · 지난 일정</b> — 성인 2·아동 1, 28,248원 결제 완료 · 오미야역에서 뉴셔틀 1정거장(오나리역) · 운영 10:00~17:00(입장마감 16:30).</p>
-  </section>
-
 
   <!-- ================= HERO : 방 ================= -->
   <section class="hero card" aria-label="띤띤의 방">
@@ -762,10 +573,10 @@ body.no-scroll{overflow:hidden}
       <button class="tab is-active" role="tab" aria-selected="true" data-filter="all">전체 <span class="cnt">6</span></button>
       <button class="tab" role="tab" aria-selected="false" data-filter="jobs">💼 채용 <span class="cnt">20</span></button>
       <button class="tab" role="tab" aria-selected="false" data-filter="housing">🏠 청약 <span class="cnt">5</span></button>
-      <button class="tab" role="tab" aria-selected="false" data-filter="parcel">📦 택배·쿠팡 <span class="cnt">3</span></button>
+      <button class="tab" role="tab" aria-selected="false" data-filter="parcel">📦 택배·쿠팡 <span class="cnt">2</span></button>
       <button class="tab" role="tab" aria-selected="false" data-filter="points">🪙 포인트·증시 <span class="cnt">2</span></button>
       <button class="tab" role="tab" aria-selected="false" data-filter="gift">🎁 경품 <span class="cnt">55</span></button>
-      <button class="tab" role="tab" aria-selected="false" data-filter="weather">☀️ 날씨·관심사 <span class="cnt">3</span></button>
+      <button class="tab" role="tab" aria-selected="false" data-filter="weather">☀️ 날씨·관심사 <span class="cnt">2</span></button>
     </div>
     <div class="search" id="search">
       <svg class="mag" viewBox="0 0 24 24" fill="none" stroke="#6E5747" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.4-3.4"/></svg>
@@ -1431,20 +1242,13 @@ body.no-scroll{overflow:hidden}
       </div>
 
       <details class="grp" open>
-        <summary>주문 · 배송 <span class="cnt">3</span></summary>
+        <summary>주문 · 배송 <span class="cnt">2</span></summary>
         <div class="grp-body">
           <ul class="orders">
             <li class="order s-item">
               <div>
                 <h3>저스트글로우 베르베린</h3>
                 <p>39,800원 · 네이버페이 결제 · 12/7 구매확정(+796원) · 리뷰 작성 완료</p>
-              </div>
-              <span class="chip ok">구매확정</span>
-            </li>
-            <li class="order s-item">
-              <div>
-                <h3>유심사스토어 일본 eSIM</h3>
-                <p>11,690원 · 11/30 구매확정 완료, +816원 적립 · 리뷰 +150원은 지시 전 보류</p>
               </div>
               <span class="chip ok">구매확정</span>
             </li>
@@ -1482,12 +1286,11 @@ body.no-scroll{overflow:hidden}
       <div class="checklist-wrap">
         <div class="checklist-top">
           <h4>✓ 오늘 볼 일</h4>
-          <span class="check-progress">0/3</span>
+          <span class="check-progress">0/2</span>
         </div>
         <ul class="checklist" data-store="parcel">
           <li><label><input type="checkbox" data-key="p1"><span>유라비 맨투맨 리뷰 사진 준비하기</span></label></li>
           <li><label><input type="checkbox" data-key="p2"><span>저스트글로우 베르베린 배송 상태 확인하기</span></label></li>
-          <li><label><input type="checkbox" data-key="p3"><span>eSIM 리뷰(+150원) 쓸지 정하기</span></label></li>
         </ul>
       </div>
 
@@ -1519,8 +1322,8 @@ body.no-scroll{overflow:hidden}
           <h4>🟢 네이버페이</h4>
           <div class="big">21,554<small>원</small></div>
           <p>12/7 13:10 현재 잔액 <b>21,554원</b> · 네이버페이 머니 7,270원 · 12월 누적 17,914원</p>
-          <p>12/7 13:00 일본 eSIM(3일·11,690원) <b>텍스트 리뷰 5점 +50원</b> — 사진을 붙여야 하는 150원은 사진이 없어 50원으로 적립됐어요. 현장결제 「포인트 뽑기」 8건은 결제 직후 이미 전부 지급 완료(합 20원)여서 남은 뽑기는 없어요.</p>
-          <p>12/7 10:52~11:05에 <b>구매확정 1건 +796원</b>(저스트글로우 베르베린) · <b>결제 적립 4건 +6,079원</b>(칸데오 호텔 오미야 2,230 · Iam 호텔 1,815 · 비피젠 키즈 1,990 · 이삭토스트 44) · <b>리뷰 8건 +750원</b>(베르베린 500 · 반바지 200 · 폰타네 50)을 받았어요.</p>
+          <p>12/7 13:00 <b>텍스트 리뷰 1건 5점 +50원</b> — 사진을 붙여야 하는 150원은 사진이 없어 50원으로 적립됐어요. 현장결제 「포인트 뽑기」 8건은 결제 직후 이미 전부 지급 완료(합 20원)여서 남은 뽑기는 없어요.</p>
+          <p>12/7 10:52~11:05에 <b>구매확정 1건 +796원</b>(저스트글로우 베르베린) · <b>결제 적립 4건 +6,079원</b>(비피젠 키즈 외 3건) · <b>리뷰 8건 +750원</b>(베르베린 500 · 반바지 200 · 폰타네 50)을 받았어요.</p>
           <p style="color:#2C7C5D"><b>오늘 10:00</b> 클릭 포인트를 받고, <b>고객확인 재이행</b>도 같이 알려드려요 — 11/19 안내 메일 기준 기한이 <b>12/19 전후</b>라 네이버페이 → 설정(⚙️) → 고객확인제도 관리에서 개인정보·직업정보·본인확인을 입력하시면 돼요.</p>
           <p style="color:#A5740A">클릭 포인트에서 개인정보 수집·동의·입력·설문 제출이 필요한 항목은 절대 건너뛰어요(고객확인은 제도상 필요한 본인 확인이라 따로 알려드려요).</p>
         </div>
@@ -1586,7 +1389,7 @@ body.no-scroll{overflow:hidden}
           <span class="check-progress">0/3</span>
         </div>
         <ul class="checklist" data-store="points">
-          <li><label><input type="checkbox" data-key="o3"><span>12/7 네이버페이 — 구매확정 1건 · 리뷰 9건(일본 eSIM 포함) 완료, 잔액 21,554원. 현장결제 포인트 뽑기 8건은 이미 지급 완료</span></label></li>
+          <li><label><input type="checkbox" data-key="o3"><span>12/7 네이버페이 — 구매확정 1건 · 리뷰 9건 완료, 잔액 21,554원. 현장결제 포인트 뽑기 8건은 이미 지급 완료</span></label></li>
           <li><label><input type="checkbox" data-key="o4"><span>네이버페이 고객확인 재이행 — 기한 12/19 전후 · 설정 → 고객확인제도 관리에서 개인정보·직업정보·본인확인 입력</span></label></li>
           <li><label><input type="checkbox" data-key="o2"><span>클릭 포인트에서 개인정보 동의 항목은 건너뛰었는지 확인하기</span></label></li>
         </ul>
@@ -2614,44 +2417,6 @@ body.no-scroll{overflow:hidden}
         <p>07시 현재 <b>6℃(체감 3℃)</b>에 이슬비가 내리고 있고 낮 최고는 9℃예요. 아침 7~8시 이슬비(69~79%)에서 <b>9~12시에는 비</b>로 굵어져 강수확률이 80~84%까지 오르고, 13~15시는 다시 이슬비(51~78%), <b>16시부터는 흐림</b>으로 그쳐요. 하루 강수확률 99%에 바람은 북풍 11~15km/h라 <b>3단 우산</b>이 확실해요. 미세먼지는 PM10 9 · PM2.5 7로 둘 다 <b>좋음</b>이고, 체감 3℃라 아침 등원길엔 목도리나 얇은 패딩이 편해요. 낮에도 9℃까지라 두꺼운 외투까지는 필요 없어요. 12/9(수)~12/10(목)은 다시 이슬비, <b>12/11(금)~12/12(토)는 맑음</b>이에요. (Apple Weather · AirKorea)</p>
       </div>
 
-      <div class="pane s-item" style="margin-bottom:10px">
-        <h4>✈️ 오사카 · 도쿄 여행 <span style="font-weight:700;color:#2C7C5D;font-size:11px">12/4~12/6 · 귀국 완료</span></h4>
-        <p style="font-size:11.8px;font-weight:800;color:#B07A00;margin:6px 0 0">12/4(금) 오사카 <span style="color:#2C7C5D;font-weight:700;font-size:11px">✓ 지난 일정</span></p>
-        <p style="font-size:12.2px;font-weight:800;color:#2C7C5D;margin:3px 0 5px">☀️ 종일 맑음 · 8~15℃ · 비 0%</p>
-        <ul class="bul" style="margin-top:2px">
-          <li><b>07:15</b> 인천공항 T2 → 오사카 · 에어서울 RS301 — <span style="color:#2C7C5D;font-weight:700">✓ 모바일 체크인 완료(12/3)</span></li>
-          <li><b>탑승구 287번</b> (286→287 변경) T2 동편(셔틀트레인 미이용) · 체크인 카운터 <b>E01~E10</b> · 추천 출국장 <b>1번 출국장</b></li>
-          <li><b>10:05</b> 난카이 라피트 — QR 미리 열어두기</li>
-          <li><b>12:10</b> 커비카페 OSAKA 3명 — 예약번호 대시보드에서 확인</li>
-          <li><b>15:00</b> Iam 호텔 체크인 (12/5 10:00 체크아웃)</li>
-        </ul>
-        <p style="font-size:11.8px;font-weight:800;color:#B07A00;margin:8px 0 0">12/5(토) 오사카 → 도쿄 <span style="color:#2C7C5D;font-weight:700;font-size:11px">✓ 지난 일정</span></p>
-        <p style="font-size:12.2px;font-weight:800;color:#2C7C5D;margin:3px 0 5px">☀️ 오사카 5~18℃ · 도쿄 6~17℃ · 오미야 4~17℃ 모두 맑음(낮 비 0% · 오사카 저녁 19시 잠깐 이슬비 14%)</p>
-        <ul class="bul" style="margin-top:2px">
-          <li><b>~09:00</b> Iam 호텔 체크아웃(마감 10:00) → 신오사카역</li>
-          <li><b>09:33</b> 신오사카 → 12:03 도쿄 · N700계 3호차 4-D·4-E·5-D (QR 개찰)</li>
-          <li><b>12:03~15:00</b> 도쿄역 반나절 — 캐리어는 B1 그란스타 클록(08:30~21:00)에 맡기고 도쿄 캐릭터 스트리트 · KITTE 6층 옥상정원(무료) · 포켓몬센터 DX</li>
-          <li><b>15:00</b> 칸데오 호텔 오미야 체크인 (12/6 11:00 체크아웃)</li>
-        </ul>
-        <p style="font-size:12px;font-weight:900;color:#B07A00;margin:8px 0 0">▶ 12/6(일) 지난 일정 · 철도박물관 · 도쿄 출국</p>
-        <p style="font-size:12.2px;font-weight:800;color:#C0335C;margin:3px 0 5px">🌧️ 오미야 07~08시 비(100%) → 09~11시 이슬비(37~66%) → 12시부터 그치고 흐림 · 오미야 14~16℃ · 도쿄 15~17℃</p>
-        <ul class="bul" style="margin-top:2px">
-          <li><b>11:00</b> 칸데오 호텔 오미야 체크아웃 — 11:00 전에 짐을 정리하고, 관람 뒤 다시 오미야로 돌아와 짐을 찾았어요</li>
-          <li><b>사이타마 철도박물관</b> — 오미야역에서 뉴셔틀 1정거장(오나리역) 도보 1분 · 운영 <b>10:00~17:00</b>(입장마감 16:30, 화요일 휴무) · 12/6 관람 완료</li>
-          <li><b>추첨 앱</b> — 박물관 안에서 10:00·13:00 두 번 응모(미니운전 열차) · 우천 시 운행 중단될 수 있어요</li>
-          <li><b>사이타마 철도박물관 입장권</b> — 예약 완료 (성인 2·아동 1, 바우처 메일 확인) · 바우처로 바로 입장(날짜 지정, 1인 1회) · 실물 열차 36대가 있는 실내 위주라 비 오는 날에 좋아요</li>
-          
-          <li>도쿄에서 출국 — 오전 11시까지 이슬비, 낮 12시부터 그치고 흐렸어요. <b>오전 이동은 3단 우산으로</b></li>
-          <li><b>면세 세관 확인</b> 짐 부치기 전에 세관 전용 와이파이 <code>Customs_WiFi_For_TaxRefund</code> / <code>jcustoms</code> 연결 → Visit Japan Web에서 Confirm</li>
-        </ul>
-        <ul class="bul" style="margin-top:8px">
-          <li><b>12/6(일) 06:50</b> 최신 날씨 재확인 <span class="chip ok">✓ 완료</span> — 오미야·도쿄 모두 오전 7~11시 비·이슬비, 12시부터 그치고 흐림 · 오전 이동에 3단 우산</li>
-          <li><b>12/5 이동</b> 신오사카 09:33 → 도쿄 12:03 신칸센, 칸데오 호텔 오미야 도착 완료 — 12/6 철도박물관 뒤 도쿄에서 출국했어요</li>
-          <li style="color:#2C7C5D"><b>12/6 귀국 완료</b> — 도쿄 출국으로 12/4~12/6 일정을 마쳤어요. 오늘부터 다시 일상 루틴이 돌아가요</li>
-        </ul>
-        <p style="font-size:12px;color:var(--ink3);margin-top:6px;line-height:1.6">12/6 06:50 최신 예보 — 오미야는 07~08시 비 100%, 09~11시 이슬비 37~66%, 도쿄는 07~08시 비 100%, 09~11시 이슬비 39~72%이고 <b>12시부터 비가 그쳐 흐림</b>이에요. 낮 기온은 오미야 14~16℃, 도쿄 15~17℃였고, 오전에만 비를 만나 3단 우산 하나로 마쳤어요.<br><a href="https://developer.apple.com/weatherkit/data-source-attribution/" target="_blank" rel="noopener" style="color:var(--ink3)">&#xF8FF; Weather</a></p>
-      </div>
-
       <p style="font-size:12.5px;color:var(--ink2);margin:12px 2px 8px;display:flex;gap:6px;align-items:center">
         <span aria-hidden="true">🚂</span> 7세 아이가 좋아하는 기차 — 인천에서 2시간 안쪽으로 다녀올 곳
       </p>
@@ -2868,7 +2633,6 @@ body.no-scroll{overflow:hidden}
     <h3>주문 · 배송</h3>
     <ul class="bul">
       <li>저스트글로우 베르베린 39,800원 — 12/7 구매확정 완료(+796원) · 리뷰 작성 완료</li>
-      <li>유심사스토어 일본 eSIM 11,690원 — 11/30 구매확정 완료, +816원 적립. 리뷰 +150원은 말씀하시면 쓸게요.</li>
       <li>유라비 그레이 맨투맨 — 미작성 리뷰, 사진을 기다리는 중이에요.</li>
     </ul>
 
@@ -2892,17 +2656,17 @@ body.no-scroll{overflow:hidden}
   <div class="modal-card">
     <button class="modal-close" aria-label="닫기">✕</button>
     <h2 id="mo-title">🪙 포인트 · 증시</h2>
-    <p class="lead">최근 확인(12/7 16:35) — 16:30 KB 장마감코멘트 완료(코스피 5,223 -0.34% · 코스닥 707 -0.58%) · 네이버페이 구매확정·리뷰·적립·eSIM 리뷰(+8,772원) · 잔액 21,554원 · 오늘 10:00 클릭 포인트와 고객확인 알림 예정</p>
+    <p class="lead">최근 확인(12/7 16:35) — 16:30 KB 장마감코멘트 완료(코스피 5,223 -0.34% · 코스닥 707 -0.58%) · 네이버페이 구매확정·리뷰·적립(+8,772원) · 잔액 21,554원 · 오늘 10:00 클릭 포인트와 고객확인 알림 예정</p>
 
     <h3>네이버페이</h3>
     <ul class="bul">
-      <li>여행 뒤 재개한 클릭 루틴이 12/7 10:00에 <b>실행 완료</b>됐어요 — 15원×7건 +105원</li>
+      <li>재개한 클릭 루틴이 12/7 10:00에 <b>실행 완료</b>됐어요 — 15원×7건 +105원</li>
       <li>현재 잔액 <b>21,554원</b> (12/7 13:10 기준) · 네이버페이 머니 7,270원</li>
       <li>12/7 클릭 적립 <b>+105원</b> — 15원×7(삼성생명 연금보험 · Npay 우리 체크카드 · 르노코리아 퀴즈 · 메가스터디 엘리하이 · 카누 · 네플스 적립챌린지 · 슈퍼적립)</li>
       <li>12/7 10:15 트립닷컴 직연동 프로모션(10~12월) <b>+8,921원</b> 입금 — 이벤트적립 100%</li>
       <li>12월 누적 적립 <b>17,914원</b> (이벤트 10,235 · 구매 5,150 · 머니 1,327 · 리뷰 800 · 멤버십 398 · 결제혜택 4)</li>
       <li>12/7 10:52~11:05에 <b>구매확정 1건(796원)</b>·<b>리뷰 8건(750원)</b>·<b>결제 적립 4건(6,079원)</b>을 처리했어요 — 베르베린 구매확정, 리뷰는 베르베린·남자 반바지·폰타네 쉘터·토리야 닭꼬치 5종.</li>
-      <li>12/7 13:00 일본 eSIM 리뷰를 <b>5점·텍스트로 등록</b>했어요(+50원). 150원은 포토/동영상 리뷰에만 주는 혜택이라(최초 작성 시 첨부해야 인정) 사진 없이 쓴 이번 리뷰는 50원이 적립됐어요.</li>
+      <li>12/7 13:00 <b>리뷰 1건을 5점·텍스트로 등록</b>했어요(+50원). 150원은 포토/동영상 리뷰에만 주는 혜택이라(최초 작성 시 첨부해야 인정) 사진 없이 쓴 이번 리뷰는 50원이 적립됐어요.</li>
       <li>현장결제 「포인트 뽑기」는 8건 모두 <b>이미 지급 완료</b> 상태예요 — 결제 직후(또는 며칠 안에) 1원×2배 = 2원씩 자동 적립됐고, 결제내역의 버튼은 안내 페이지로 연결될 뿐 새로 뽑을 기회는 없어요. 12월 뽑기 2/50회, 3개월 혜택 184원.</li>
       <li>개인정보 수집·이용 동의, 제3자 제공, 마케팅 수신, 본인인증, 회원가입, 보험·대출 조회, 퀴즈·설문 제출이 필요한 항목은 건너뛰어요.</li>
     </ul>
@@ -3076,27 +2840,7 @@ body.no-scroll{overflow:hidden}
   <div class="modal-card">
     <button class="modal-close" aria-label="닫기">✕</button>
     <h2 id="mw-title">☀️ 날씨 · 기차 나들이</h2>
-    <p class="lead">12/7 인천 서해구 현재 10℃(체감 6℃) · 최저 7℃ / 최고 11℃ · 이슬비 → 오전 11시부터 비, 강수확률 100% · 미세먼지 좋음(PM10 4) · 초미세먼지 좋음(PM2.5 2)</p>
-
-    <h3>✈️ 오사카 · 도쿄 여행 (12/4~12/6) <span style="font-size:11.5px;color:#2C7C5D">· 귀국 완료</span></h3>
-    <ul class="bul">
-      <li><b>12/4(금) 07:15</b> 인천공항 T2 → 오사카 · 에어서울 RS301 — 모바일 체크인 완료(12/3)</li>
-      <li><b>☀️ 12/4 날씨</b> 오사카 종일 맑음 · 8~15℃ · 비 0%</li>
-      <li><b>탑승구 287번</b> (286→287 변경) T2 동편(셔틀트레인 미이용) · 체크인 E01~E10 · 추천 출국장 1번</li>
-      <li><b>12/4 10:05</b> 난카이 라피트 — QR 미리 열어두기</li>
-      <li><b>12/4 12:10</b> 커비카페 OSAKA 3명 — 예약번호 대시보드에서 확인 (전날까지 마이페이지 취소 가능)</li>
-      <li><b>12/4 15:00</b> Iam 호텔 체크인 → 12/5 10:00 체크아웃 · 스탠다드 3인룸</li>
-      <li><b>12/5 09:33</b> 신오사카 → 12:03 도쿄 · N700계 3호차 4-D·4-E·5-D, QR 개찰</li>
-      <li><b>☀️ 12/5 날씨</b> 오사카 5~18℃ · 도쿄 6~17℃ · 오미야 4~17℃ 모두 맑음(낮 비 0%, 오사카 저녁 19시 이슬비 14%)</li>
-      <li><b>12/5 15:00</b> 칸데오 호텔 오미야 체크인 → 12/6 11:00 체크아웃 · 트윈룸</li>
-      <li><b>12/6 10:00</b> 사이타마 철도박물관 — 오미야역에서 뉴셔틀 1정거장(오나리역) · 운영 10:00~17:00(입장마감 16:30, 화요일 휴무) · Klook 입장권 예약 완료 (성인 2·아동 1, 28,248원, 바우처로 바로 입장)</li>
-      <li><b>🌧️ 12/6 날씨</b> 오미야 07~08시 비(100%)·09~11시 이슬비 37~66% · 도쿄 07~08시 비(100%)·09~11시 이슬비 39~72% → 12시부터 그치고 흐림 · 오미야 14~16℃ · 도쿄 15~17℃</li>
-      <li><b>12/6(일) 지난 일정</b> 철도박물관 → 도쿄에서 출국 — 오전 11시까지 비·이슬비, 낮부터 흐림이었고 무사히 귀국했어요</li>
-      <li><b>면세 세관 확인</b> 체크인 전 세관 와이파이 <code>Customs_WiFi_For_TaxRefund</code> / <code>jcustoms</code> (소문자) 연결 → Visit Japan Web 리펀드 절차 Confirm</li>
-      <li><b>12/6(일) 06:50</b> 최신 날씨 재확인 <span class="chip ok">✓ 완료</span> — 오미야·도쿄 오전 비·이슬비, 12시부터 흐림</li>
-      <li><b>12/5 이동</b> 신오사카 → 도쿄 신칸센·칸데오 호텔 오미야 도착 완료 — 오늘은 철도박물관 뒤 도쿄에서 출국</li>
-    </ul>
-    <p style="font-size:12.5px;color:var(--ink2);line-height:1.6">12/6 06:50 최신 예보는 오미야 07~08시 비 100%·09~11시 이슬비 37~66%, 도쿄 07~08시 비 100%·09~11시 이슬비 39~72%이고 12시부터 비가 그쳐 흐림이에요. 낮 기온은 오미야 14~16℃, 도쿄 15~17℃예요. 오전 이동은 3단 우산 하나로 마쳤고, 여행은 12/6 도쿄 출국으로 끝났어요.<br><a href="https://developer.apple.com/weatherkit/data-source-attribution/" target="_blank" rel="noopener" style="color:var(--ink3)">&#xF8FF; Weather</a></p>
+    <p class="lead">12/8 인천 서해구 07:00 현재 6℃(체감 3℃) · 최저 6℃ / 최고 9℃ · 이슬비 → 9~12시 비(강수확률 80~84%) → 16시부터 흐림 · 미세먼지 좋음(PM10 9 · PM2.5 7)</p>
 
     <h3>🚂 기차 체험 · 박물관</h3>
     <ul class="bul">
@@ -3464,93 +3208,6 @@ body.no-scroll{overflow:hidden}
   applyFilter();
 })();
 
-</script>
-<script>
-/* 일본 여행 짐 체크리스트 — 체크 상태를 localStorage에 저장 */
-(function () {
-  "use strict";
-  var card = document.getElementById("trip-pack");
-  if (!card) return;
-
-  var KEY = "hyejin-dashboard-trip-pack-2026-12";
-  var boxes = Array.prototype.slice.call(card.querySelectorAll('input[type="checkbox"]'));
-  var groups = Array.prototype.slice.call(card.querySelectorAll(".pack-grp"));
-  var countEl = card.querySelector(".trip-count");
-  var resetBtn = card.querySelector(".trip-reset");
-
-  function load() {
-    try {
-      return JSON.parse(window.localStorage.getItem(KEY) || "{}") || {};
-    } catch (e) {
-      return {};
-    }
-  }
-
-  function save(map) {
-    try {
-      window.localStorage.setItem(KEY, JSON.stringify(map));
-    } catch (e) { /* 저장이 막힌 환경에서는 화면 상태만 유지 */ }
-  }
-
-  function paint() {
-    var done = 0;
-    groups.forEach(function (g) {
-      var gb = Array.prototype.slice.call(g.querySelectorAll('input[type="checkbox"]'));
-      var gd = 0;
-      gb.forEach(function (b) { if (b.checked) gd++; });
-      var badge = g.querySelector(".n");
-      if (badge) badge.textContent = gd + "/" + gb.length;
-      if (gb.length > 0 && gd === gb.length) g.classList.add("all-done");
-      else g.classList.remove("all-done");
-      done += gd;
-    });
-    if (countEl) {
-      countEl.textContent = done + " / " + boxes.length + " 완료";
-      if (boxes.length > 0 && done === boxes.length) countEl.classList.add("is-done");
-      else countEl.classList.remove("is-done");
-    }
-  }
-
-  var saved = load();
-  boxes.forEach(function (b) {
-    var key = b.getAttribute("data-key") || "";
-    if (saved[key]) b.checked = true;
-    b.addEventListener("change", function () {
-      var map = load();
-      map[key] = b.checked;
-      save(map);
-      paint();
-    });
-  });
-
-  if (resetBtn) {
-    resetBtn.addEventListener("click", function () {
-      if (!window.confirm("체크한 내용을 모두 지울까요?")) return;
-      boxes.forEach(function (b) { b.checked = false; });
-      save({});
-      paint();
-    });
-  }
-
-  var ddayEl = card.querySelector("[data-dday]");
-  if (ddayEl) {
-    var now = new Date();
-    var today = new Date(now.getFullYear(), now.getMonth(), now.getDate());
-    var start = new Date(2026, 11, 4);
-    var end = new Date(2026, 11, 6);
-    var toStart = Math.round((start.getTime() - today.getTime()) / 86400000);
-    var toEnd = Math.round((end.getTime() - today.getTime()) / 86400000);
-    var label;
-    if (toStart > 0) label = "출국까지 " + toStart + "일 · 12/4 07:15 인천공항 T2";
-    else if (toStart === 0) label = "오늘 출발 · 07:15 인천공항 T2";
-    else if (toEnd === 0) label = "여행 마지막 날 · 11:00 체크아웃 → 철도박물관 → 도쿄 출국";
-    else if (toEnd > 0) label = "여행 중 · 12/6(일) 도쿄에서 출국";
-    else label = "여행 마침 · 12/6(일) 도쿄에서 귀국 완료";
-    ddayEl.textContent = label;
-  }
-
-  paint();
-})();
 </script>
 </body>
 </html>
