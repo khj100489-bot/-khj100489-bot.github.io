@@ -15,7 +15,7 @@
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="default">
 <title>나의 하루 · 띤띤 대시보드</title>
-<meta name="description" content="내가 맡긴 일을 한눈에 — 채용, 청약, 택배·쿠팡, 포인트·증시, 경품, 날씨·관심사 (2026-12-07 13:10 기준)">
+<meta name="description" content="내가 맡긴 일을 한눈에 — 채용, 청약, 택배·쿠팡, 포인트·증시, 경품, 날씨·관심사 (2026-12-07 13:25 기준)">
 <style>
 :root{
   --bg:#FFF7EA; --card:#FFFDF8; --ink:#3A2C20; --ink2:#6E5747; --ink3:#A18C77;
@@ -572,13 +572,13 @@ body.no-scroll{overflow:hidden}
 
   <!-- ================= TODAY : 12/7 챙길 것 ================= -->
   <section class="card" aria-labelledby="h-today" style="margin:14px 0;padding:14px 15px">
-    <h2 id="h-today" style="font-size:17px;letter-spacing:-.02em;display:flex;align-items:center;gap:8px;flex-wrap:wrap">🎯 오늘 (12/7 월) 챙길 것 <span style="font-size:11.5px;font-weight:800;color:#7A4E05;background:#FFF3CC;border:1px solid #F2D590;border-radius:999px;padding:1px 8px">13:10 기준</span></h2>
+    <h2 id="h-today" style="font-size:17px;letter-spacing:-.02em;display:flex;align-items:center;gap:8px;flex-wrap:wrap">🎯 오늘 (12/7 월) 챙길 것 <span style="font-size:11.5px;font-weight:800;color:#7A4E05;background:#FFF3CC;border:1px solid #F2D590;border-radius:999px;padding:1px 8px">13:25 기준</span></h2>
     <p style="font-size:12px;color:var(--ink2);margin:5px 0 10px">비 오는 월요일 — 학원비부터 거래 종료까지 다섯 가지예요</p>
     <ul class="cond" style="margin-bottom:0">
       <li><span aria-hidden="true">⚽</span><span><b>축구 학원비 결제(이음카드 보내기)</b> — 07:00 · 07:30 · 07:50 세 번 알림</span></li>
       <li><span aria-hidden="true">🪙</span><span><b>네이버페이</b> — 클릭 <b>+105원</b> · 구매확정·리뷰·결제적립 <b>+8,722원</b> · 13:00 일본 eSIM 리뷰 <b>+50원</b> · 잔액 <b>21,554원</b></span></li>
       <li><span aria-hidden="true">⚠️</span><span><b>업비트 DNT · HBD 거래지원 종료</b> — <b>오늘 15:00</b>까지 거래, 출금은 <b>2027-01-06</b>까지예요</span></li>
-      <li><span aria-hidden="true">🎁</span><span><b>경품</b> — 대구 행복진흥원 발표 예정(스타벅스 1만원 20명) · 고용노동부 공모는 <b>오늘 마감</b>이라 응모 여부를 기다려요</span></li>
+      <li><span aria-hidden="true">🎁</span><span><b>경품</b> — 13:00에 6건 응모 완료(누적 55건) · 대구 행복진흥원은 발표일인데 아직 공지가 없어 SNS 발표를 더 지켜봐요</span></li>
       <li><span aria-hidden="true">🏠</span><span><b>청약</b> — 청라 아크원 · 송도 모아엘가 · 계양 카이브 2건 <b>모두 미지원 결정</b>(12/6·12/7). <b>결정 대기 없음</b> — 오늘 09:00 확인도 <b>인천 신규 0건</b>이었어요</span></li>
     </ul>
   </section>
@@ -697,7 +697,7 @@ body.no-scroll{overflow:hidden}
           <li><b>09:00</b><span>인천 청약 — 09:00 확인 완료 · 인천 신규 0건 · 청라·송도·계양 카이브 모두 미지원 결정 · 다음 확인 12/8 09:00</span></li>
           <li><b>10:00</b><span>네이버페이 — 클릭 15원×7건 +105원 · 구매확정 1·리뷰 8건·결제적립 4건 <b>+8,722원</b> · 13:00 일본 eSIM 리뷰 <b>+50원</b> · 잔액 21,554원</span></li>
           <li><b>10:30</b><span>쿠팡체험단 확인 — 오늘 10:30 예정 · 12/5 확인은 미선정</span></li>
-          <li><b>13:00</b><span>경품 — 오늘 13:00 예정 · 누적 49건 · 오늘 발표 대구 행복진흥원 · 고용노동부 공모 마감</span></li>
+          <li><b>13:00</b><span>경품 — 오늘 13:00 완료 · 6건 응모(누적 55건) · 대구 행복진흥원 발표 공지 대기</span></li>
           <li><b>16:30</b><span>KB 장마감 — 개장일이라 16:30 예정 · 마지막 12/4 코스피 5,241</span></li>
           <li><b>매 1시간</b><span>사람인 새 공고 — 12/4 마니교통·휴먼코아 2건 · 1시간마다 확인 중</span></li>
         </ul>
@@ -743,8 +743,8 @@ body.no-scroll{overflow:hidden}
     <button class="kpi" data-cat="gift" data-goto="sec-gift">
       <span class="kpi-ico" aria-hidden="true">🎁</span>
       <span class="kpi-lbl">경품 응모</span>
-      <span class="kpi-val">49<small>건</small></span>
-      <span class="kpi-sub">12/6 13:00 완료 · 누적 49건 · 오늘 13:00 예정</span>
+      <span class="kpi-val">55<small>건</small></span>
+      <span class="kpi-sub">12/7 13:00 완료 · 오늘 6건 · 다음 12/8 13:00</span>
       <span class="kpi-foot">오늘 발표 대구 행복진흥원 · 고용노동부 공모 오늘 마감 · 12/8 광산구·옥천·KISDI</span>
     </button>
     <button class="kpi" data-cat="weather" data-goto="sec-weather">
@@ -764,7 +764,7 @@ body.no-scroll{overflow:hidden}
       <button class="tab" role="tab" aria-selected="false" data-filter="housing">🏠 청약 <span class="cnt">5</span></button>
       <button class="tab" role="tab" aria-selected="false" data-filter="parcel">📦 택배·쿠팡 <span class="cnt">3</span></button>
       <button class="tab" role="tab" aria-selected="false" data-filter="points">🪙 포인트·증시 <span class="cnt">2</span></button>
-      <button class="tab" role="tab" aria-selected="false" data-filter="gift">🎁 경품 <span class="cnt">49</span></button>
+      <button class="tab" role="tab" aria-selected="false" data-filter="gift">🎁 경품 <span class="cnt">55</span></button>
       <button class="tab" role="tab" aria-selected="false" data-filter="weather">☀️ 날씨·관심사 <span class="cnt">3</span></button>
     </div>
     <div class="search" id="search">
@@ -816,7 +816,7 @@ body.no-scroll{overflow:hidden}
         <li class="tl-item" data-cat="gift">
           <time>13:00</time>
           <h3>공공·대기업 경품 응모</h3>
-          <p>오늘 13:00 예정 · 누적 49건 · 오늘 대구 행복진흥원 발표 · 고용노동부 공모 마감(응모 여부 대기)</p>
+          <p>오늘 13:00 6건 응모 완료 · 누적 55건 · 대구 행복진흥원 발표 공지 확인 중</p>
           <span class="state">오늘 예정</span>
         </li>
         <li class="tl-item" data-cat="points">
@@ -1532,7 +1532,7 @@ body.no-scroll{overflow:hidden}
         <span class="ico gift" aria-hidden="true">🎁</span>
         <div>
           <h2 id="h-gift">경품 · 이벤트</h2>
-          <p>매일 13:00 공공기관·대기업 설문·퀴즈 이벤트를 확인해 응모해요 · 12/6 8건 응모(누적 49건) · 오늘 13:00 예정</p>
+          <p>매일 13:00 공공기관·대기업 설문·퀴즈 이벤트를 확인해 응모해요 · 12/7 6건 응모(누적 55건) · 다음 12/8 13:00</p>
         </div>
       </div>
       <div class="sec-tools">
@@ -1553,9 +1553,10 @@ body.no-scroll{overflow:hidden}
       <div class="panes" style="margin-bottom:10px">
         <div class="pane s-item">
           <h4>📅 지금 상태</h4>
-          <div class="big">49<small>건 응모 완료</small></div>
+          <div class="big">55<small>건 응모 완료</small></div>
+          <p>12/6까지 49건에 이어 <b>12/7에 6건</b>을 더 응모했어요. 한국건설기술인협회 대국민 워크웨어 설문(커피 기프티콘), KOFICE 한류 조사연구 아카이브 만족도(투썸 30명), 국립환경과학원 대표홈페이지 만족도(기프티콘 50명), 사이언스타임즈 하반기 만족도(모바일 기프티콘 100명), 원주시 누리집 만족도(커피 50명), 국가가뭄정보포털 만족도(갤럭시 버즈4 프로 1명·에어팟5 2명·스타벅스 1만원 100명)예요.</p>
           <p>12/5까지 41건에 이어 <b>12/6에 8건</b>을 더 응모했어요. 경북 웰니스 관광지 투표(에어팟 프로3 1명·올리브영 5만원 4명 외 25명), 국립경국대 의대 신설 퀴즈(아이패드 에어11 1명·닌텐도 스위치2 1명·치킨 75명·스타벅스 163명), 과천도시공사 「과천돋보기」 설문(기프티콘 60명), 한국어촌어항공단 2차 국가어항 인식도(커피 35명), 국회예산정책처 12월 재정퀴즈(커피 30명), 안양시 10대 뉴스 투표(메가커피 50명), 행안부 착한가격업소 만족도(편의점 5천원 100명·아이스크림 1만원 3명), 부산항만공사 북항 재개발 체감도(커피 50명)예요.</p>
-          <p style="color:#A5740A">오늘(12/7)은 <b>대구 행복진흥원</b>(스타벅스 1만원 20명) 발표 예정이에요 — 확인해서 알려드려요. <b>고용노동부 「AI시대 고용노동정책, 국민이 질문한다」</b>는 <b>오늘 마감</b>인데 추첨이 아니라 심사 상금 방식이라, 응모 여부를 아직 기다리고 있어요. 다음은 <b>12/8</b>(광산구 정책퀴즈·옥천군·KISDI), <b>12/9</b>(원자력안전정보공유포털·지역문화진흥원·인천교통공사·경북 웰니스·세종교육청)예요. 광진구시설관리공단(3건)·보건복지부·용산구는 당첨자 명단 공지가 없어 개별 문자를 기다리는 중이에요.</p>
+          <p style="color:#A5740A">오늘(12/7)은 <b>대구 행복진흥원</b>(스타벅스 1만원 20명) 발표일인데, 13:55까지 누리집 공지에 명단이 안 올라왔어요 — 이 이벤트는 인스타그램으로 진행된 건이라 발표도 SNS로 나올 수 있어 조금 더 지켜볼게요. <b>고용노동부 「AI시대 고용노동정책, 국민이 질문한다」</b>는 오늘 마감이지만 추첨이 아닌 심사 상금 방식이라 응모하지 않았어요. 다음은 <b>12/8</b>(광산구 정책퀴즈·옥천군·KISDI), <b>12/9</b>(원자력안전정보공유포털·지역문화진흥원·인천교통공사·경북 웰니스·세종교육청)예요. 광진구시설관리공단(3건)·보건복지부·용산구는 당첨자 명단 공지가 없어 개별 문자를 기다리는 중이에요.</p>
         </div>
         <div class="pane s-item">
           <h4>🎯 응모 기준</h4>
@@ -1568,6 +1569,106 @@ body.no-scroll{overflow:hidden}
       </div>
 
       <details class="grp" open style="margin-bottom:10px">
+        <summary>12/7 새로 응모한 이벤트 <span class="cnt">6</span></summary>
+        <div class="grp-body">
+          <p style="font-size:11.5px;color:var(--ink3);margin-bottom:9px">12/7 13:00에 마감이 급한 순서로 골라 6건을 응모했어요. 모두 제출 완료 화면(또는 완료 알림)까지 확인했어요.</p>
+          <div class="jobs">
+
+            <article class="job s-item">
+              <div class="job-top">
+                <div>
+                  <h3>기후에너지환경부 · 국가가뭄정보포털</h3>
+                  <p class="role">사용자 만족도 조사 이벤트</p>
+                </div>
+                <span class="tag fit">발표 12/14 개별</span>
+              </div>
+              <p class="job-meta">
+                <span>🎁 갤럭시 버즈4 프로 1명 · 에어팟5 2명 · 스타벅스 1만원 100명</span>
+                <span>🗓 마감 12/9</span>
+              </p>
+              <p class="job-foot"><span class="chip ok">응모 완료</span><span>휴대폰만 동의 · 개선의견 2건 작성</span></p>
+            </article>
+
+            <article class="job s-item">
+              <div class="job-top">
+                <div>
+                  <h3>한국과학창의재단</h3>
+                  <p class="role">2026년 사이언스타임즈 하반기 만족도 조사</p>
+                </div>
+                <span class="tag fit">발표 미공개</span>
+              </div>
+              <p class="job-meta">
+                <span>🎁 모바일 기프티콘 100명</span>
+                <span>🗓 마감 12/7 (오늘)</span>
+              </p>
+              <p class="job-foot"><span class="chip ok">응모 완료</span><span>뉴스레터 구독은 신청하지 않음</span></p>
+            </article>
+
+            <article class="job s-item">
+              <div class="job-top">
+                <div>
+                  <h3>원주시</h3>
+                  <p class="role">2026년 누리집 이용 만족도 설문조사</p>
+                </div>
+                <span class="tag fit">발표 미공개</span>
+              </div>
+              <p class="job-meta">
+                <span>🎁 모바일 커피 쿠폰 50명</span>
+                <span>🗓 마감 12/8 18:00</span>
+              </p>
+              <p class="job-foot"><span class="chip ok">응모 완료</span><span>만족도 7문항 · 개선의견 1건</span></p>
+            </article>
+
+            <article class="job s-item">
+              <div class="job-top">
+                <div>
+                  <h3>한국건설기술인협회</h3>
+                  <p class="role">(대국민) 건설현장 워크웨어 선호도 설문</p>
+                </div>
+                <span class="tag fit">발표 미공개</span>
+              </div>
+              <p class="job-meta">
+                <span>🎁 커피 기프티콘 (인원 미공지)</span>
+                <span>🗓 마감 12/10</span>
+              </p>
+              <p class="job-foot"><span class="chip ok">응모 완료</span><span>휴대폰만 수집·이용 동의</span></p>
+            </article>
+
+            <article class="job s-item">
+              <div class="job-top">
+                <div>
+                  <h3>한국국제문화교류진흥원(KOFICE)</h3>
+                  <p class="role">한류 조사연구 아카이브 만족도 조사</p>
+                </div>
+                <span class="tag fit">발표 미공개</span>
+              </div>
+              <p class="job-meta">
+                <span>🎁 투썸플레이스 아메리카노 30명</span>
+                <span>🗓 마감 12/10</span>
+              </p>
+              <p class="job-foot"><span class="chip ok">응모 완료</span><span>발간연도·검색 필터 제안</span></p>
+            </article>
+
+            <article class="job s-item">
+              <div class="job-top">
+                <div>
+                  <h3>국립환경과학원</h3>
+                  <p class="role">2026년 대표홈페이지 서비스 만족도 조사</p>
+                </div>
+                <span class="tag fit">발표 미공개</span>
+              </div>
+              <p class="job-meta">
+                <span>🎁 기프티콘 50명</span>
+                <span>🗓 마감 12/13 18:00</span>
+              </p>
+              <p class="job-foot"><span class="chip ok">응모 완료</span><span>닉네임은 8199로 제출 · 당첨 시 연락처 추가 입력</span></p>
+            </article>
+
+          </div>
+        </div>
+      </details>
+
+      <details class="grp" style="margin-bottom:10px">
         <summary>12/6 새로 응모한 이벤트 <span class="cnt">8</span></summary>
         <div class="grp-body">
           <p style="font-size:11.5px;color:var(--ink3);margin-bottom:9px">12/6 13:00에 마감이 급한 순서로 골라 8건을 응모했어요. 모두 제출 완료 화면(또는 완료 알림)까지 확인했어요.</p>
@@ -2830,7 +2931,7 @@ body.no-scroll{overflow:hidden}
   <div class="modal-card">
     <button class="modal-close" aria-label="닫기">✕</button>
     <h2 id="modal-gift-title">🎁 경품 · 이벤트</h2>
-    <p class="lead">매일 13:00 공공기관·지자체·대기업 설문·퀴즈 이벤트 · 12/6 8건 응모(누적 49건) · 오늘 발표 대구 행복진흥원 · 고용노동부 공모 오늘 마감</p>
+    <p class="lead">매일 13:00 공공기관·지자체·대기업 설문·퀴즈 이벤트 · 12/7 6건 응모(누적 55건) · 대구 행복진흥원 발표 공지 확인 중</p>
 
     <h3>응모하는 이벤트</h3>
     <ul class="bul">
