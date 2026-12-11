@@ -8,5 +8,17 @@
 </head>
 <body>
 <iframe src="./index.html?m=1" title="390px 미리보기"></iframe>
+<script>
+  // 미리보기 전용: 데스크톱 크롬의 스크롤바 폭이 390px 화면을 가리지 않도록 숨김(iPhone은 원래 겹침 스크롤바)
+  var f = document.querySelector('iframe');
+  f.addEventListener('load', function () {
+    try {
+      var d = f.contentDocument;
+      var s = d.createElement('style');
+      s.textContent = 'html{scrollbar-width:none}html::-webkit-scrollbar{display:none}';
+      d.head.appendChild(s);
+    } catch (e) {}
+  });
+</script>
 </body>
 </html>
