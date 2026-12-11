@@ -15,7 +15,7 @@
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="default">
 <title>나의 하루 · 띤띤 대시보드</title>
-<meta name="description" content="내가 맡긴 일을 한눈에 — 증시, 포인트, 경품, 쿠팡, 채용, 메일, 청약 (2026-12-11 17:30 기준)">
+<meta name="description" content="내가 맡긴 일을 한눈에 — 증시, 포인트, 경품, 쿠팡, 채용, 메일, 청약 (2026-12-12 07:00 기준)">
 <style>
 :root{
   --bg:#F7F4EC; --paper:#FFFEFB; --paper2:#FBF8F0;
@@ -251,7 +251,7 @@ details.chk .cnt{font-size:11px;font-weight:800;color:var(--ink3);font-variant-n
       <span class="brand-mark" aria-hidden="true">ㄷ</span>
       <div>
         <h1>나의 하루</h1>
-        <p class="sub">12월 11일 금요일 · 17:30 기준</p>
+        <p class="sub">12월 12일 토요일 · 07:00 기준</p>
       </div>
     </div>
     <span class="live"><span class="dot" aria-hidden="true"></span>띤띤</span>
@@ -266,12 +266,12 @@ details.chk .cnt{font-size:11px;font-weight:800;color:var(--ink3);font-variant-n
     <div class="cell">
       <span class="k">네이버페이</span>
       <span class="v">21,869<small>원</small></span>
-      <span class="s">오늘 +45원</span>
+      <span class="s">오늘 10:00 예정</span>
     </div>
     <div class="cell">
       <span class="k">경품 응모</span>
       <span class="v">76<small>건</small></span>
-      <span class="s">오늘 +6건</span>
+      <span class="s">오늘 13:00 예정</span>
     </div>
   </section>
 
@@ -289,13 +289,23 @@ details.chk .cnt{font-size:11px;font-weight:800;color:var(--ink3);font-variant-n
 
     <!-- ================= 증시 ================= -->
     <section class="panel is-active" id="panel-stock" role="tabpanel" aria-labelledby="tab-stock" data-panel="stock" tabindex="0">
+      <div class="card" style="padding:12px 14px 13px;margin-bottom:11px">
+        <div class="row-top">
+          <div>
+            <h3 style="font-size:13.2px">오늘(12/12 토)은 주말 휴장이에요</h3>
+            <p class="role">다음 코멘트는 <b>월요일(12/14) 08:00 모닝</b> · <b>16:30 장마감</b>이에요.</p>
+          </div>
+          <span class="stamp wait">주말 휴장</span>
+        </div>
+      </div>
+
       <article class="card">
         <div class="card-h">
           <div>
             <p class="eyebrow">KB증권 리서치 · 12/11 장마감</p>
             <h2>「긴축과 AI 우려의 이중고」<span class="small">KB 원제 「'설상가상' 코스피 -5%대 하락↓」</span></h2>
           </div>
-          <span class="stamp">16:30 완료</span>
+          <span class="stamp">12/11 마감</span>
         </div>
 
         <div class="quote">
@@ -342,7 +352,6 @@ details.chk .cnt{font-size:11px;font-weight:800;color:var(--ink3);font-variant-n
         </ul>
 
         <a class="btn" href="https://kbthink.com/investment/today-pick/2612/261211-2.html" target="_blank" rel="noopener noreferrer">KB 원문 보기 ↗</a>
-        <p class="callout green">주말은 휴장이라 다음 증시 코멘트는 <b>월요일(12/14) 08:00 모닝코멘트</b>예요.</p>
       </article>
     </section>
 
@@ -351,8 +360,8 @@ details.chk .cnt{font-size:11px;font-weight:800;color:var(--ink3);font-variant-n
       <article class="card">
         <div class="card-h">
           <div>
-            <p class="eyebrow">네이버페이 클릭 포인트 · 12/11</p>
-            <h2>잔액과 오늘 적립<span class="small">10:25 클릭 루틴 완료</span></h2>
+            <p class="eyebrow">네이버페이 클릭 포인트 · 12/11 마지막 확인</p>
+            <h2>잔액과 12/11 적립<span class="small">12/11 10:25 완료 · 오늘 10:00 예정</span></h2>
           </div>
           <span class="stamp">+45원</span>
         </div>
@@ -362,13 +371,13 @@ details.chk .cnt{font-size:11px;font-weight:800;color:var(--ink3);font-variant-n
         <div class="kv">
           <div class="kv-row"><span class="kv-k">12월 누적</span><span class="kv-v"><b>18,227원</b> 적립</span></div>
           <div class="kv-row"><span class="kv-k">네이버페이 머니</span><span class="kv-v"><b>7,270원</b></span></div>
-          <div class="kv-row"><span class="kv-k">오늘 적립</span><span class="kv-v"><b>3건 +45원</b> — 삼성화재 다이렉트 15원 · DB손해보험 다이렉트 15원 · KB손해보험 다이렉트 15원</span></div>
+          <div class="kv-row"><span class="kv-k">12/11 적립</span><span class="kv-v"><b>3건 +45원</b> — 삼성화재 다이렉트 15원 · DB손해보험 다이렉트 15원 · KB손해보험 다이렉트 15원</span></div>
         </div>
 
         <ul class="bul">
           <li>15원 캠페인 20여 건과 인기 배너는 <b>캠페인당 1회</b>라 이미 적립 완료 상태예요.</li>
           <li>신차·시승 10원, 증권소식 2원, 스토어 1원 오퍼도 이전에 받아 새로 받을 게 없었어요.</li>
-          <li>오늘은 잔액 <b>21,824원</b>에서 <b>+45원</b>이 붙어 <b>21,869원</b>이 됐어요.</li>
+          <li>12/11에는 잔액 <b>21,824원</b>에서 <b>+45원</b>이 붙어 <b>21,869원</b>이 됐어요. 오늘 10:00에 다시 확인해 새로 받을 것이 있는지 살펴볼게요.</li>
         </ul>
 
         <p class="callout"><b>고객확인 재이행</b> 기한이 <b>12/19 전후</b>예요(11/19 안내 메일 기준). 네이버페이 → 설정(⚙️) → 고객확인제도 관리에서 개인정보·직업정보·본인확인을 입력하시면 돼요.</p>
@@ -403,14 +412,14 @@ details.chk .cnt{font-size:11px;font-weight:800;color:var(--ink3);font-variant-n
         <div class="card-h">
           <div>
             <p class="eyebrow">공공·대기업 경품 · 매일 13:00</p>
-            <h2>누적 응모와 오늘 응모<span class="small">12/11 13:00 · 6건 응모 완료</span></h2>
+            <h2>누적 응모와 최근 응모<span class="small">12/11 13:00 · 6건 응모 완료 · 오늘 13:00 예정</span></h2>
           </div>
           <span class="stamp">76건</span>
         </div>
 
-        <p class="big">76<small>건</small><span class="delta" style="color:var(--terra)">오늘 +6</span></p>
+        <p class="big">76<small>건</small><span class="delta" style="color:var(--terra)">12/11 +6</span></p>
 
-        <h3 style="font-size:12.5px;font-weight:800;margin:14px 0 0;color:var(--ink2)">오늘(12/11) 응모한 6건</h3>
+        <h3 style="font-size:12.5px;font-weight:800;margin:14px 0 0;color:var(--ink2)">12/11 응모한 6건</h3>
         <div class="rows">
           <a class="row" href="https://docs.google.com/forms/d/e/1FAIpQLSdvjnRX7mTgZTkksIRCNFWa8KyFw5HFcRzFwDg-OmDwxPK9oA/viewform" target="_blank" rel="noopener noreferrer">
             <div class="row-top">
@@ -418,7 +427,7 @@ details.chk .cnt{font-size:11px;font-weight:800;color:var(--ink3);font-variant-n
                 <h3>한국국제문화교류진흥원(KOFICE)</h3>
                 <p class="role">AI 기반 한류 빅데이터 대시보드 사용자 만족도 조사</p>
               </div>
-              <span class="tag wait">오늘 마감</span>
+              <span class="tag done">응모 완료</span>
             </div>
             <p class="meta"><span>🎁 배달의민족 1만원 20명</span><span>마감 12/11</span><span>발표 미공개</span></p>
           </a>
@@ -428,7 +437,7 @@ details.chk .cnt{font-size:11px;font-weight:800;color:var(--ink3);font-variant-n
                 <h3>한국국제협력단(KOICA)</h3>
                 <p class="role">MAGAZINE KOICA 독자 만족도 조사</p>
               </div>
-              <span class="tag wait">오늘 마감</span>
+              <span class="tag done">응모 완료</span>
             </div>
             <p class="meta"><span>🎁 GS25 모바일 2만원 50명</span><span>마감 12/11</span><span>개별 연락·웹진 발표</span></p>
           </a>
@@ -485,7 +494,7 @@ details.chk .cnt{font-size:11px;font-weight:800;color:var(--ink3);font-variant-n
           <div class="kv-row"><span class="kv-k">월급방위대</span><span class="kv-v">재정경제부 의견수렴 — 커피 1만원 30명, 발표일·명단 미표기</span></div>
           <div class="kv-row"><span class="kv-k">용산구</span><span class="kv-v">자치이음 페스타 우승팀 맞히기 — 커피 5천원 100명, 개별 안내</span></div>
         </div>
-        <p class="callout">7건 모두 <b>공개 명단이 없어</b> 이름·번호 대조가 안 돼요. <b>문자와 공식 SNS</b>로만 확인할 수 있어 오늘 확정된 당첨·미당첨은 없어요.</p>
+        <p class="callout">7건 모두 <b>공개 명단이 없어</b> 이름·번호 대조가 안 돼요. <b>문자와 공식 SNS</b>로만 확인할 수 있어 12/11까지 확정된 당첨·미당첨은 없어요.</p>
 
         <details class="more">
           <summary>응모 기준과 개인정보 범위</summary>
@@ -505,25 +514,25 @@ details.chk .cnt{font-size:11px;font-weight:800;color:var(--ink3);font-variant-n
       <article class="card">
         <div class="card-h">
           <div>
-            <p class="eyebrow">쿠팡 리뷰 · 12/11 08:39 확인</p>
-            <h2>리뷰 점수와 배송<span class="small">오늘 리뷰 5건 등록 완료</span></h2>
+            <p class="eyebrow">쿠팡 리뷰 · 12/12 06:48 확인</p>
+            <h2>리뷰 점수와 작성 가능<span class="small">12/11 리뷰 5건 등록 · 오늘 21:00 사진찍기 알림(2차)</span></h2>
           </div>
-          <span class="stamp">+2,462점</span>
+          <span class="stamp">+4점</span>
         </div>
 
         <div class="stats">
-          <div class="stat"><span class="k">리뷰 점수</span><span class="v">14,647<small>점</small></span><span class="s">12,185 → +2,462</span></div>
+          <div class="stat"><span class="k">리뷰 점수</span><span class="v">14,651<small>점</small></span><span class="s">14,647 → +4</span></div>
           <div class="stat"><span class="k">랭킹</span><span class="v">308,983<small>등</small></span><span class="s">도움 15명</span></div>
-          <div class="stat"><span class="k">작성한 리뷰</span><span class="v">103<small>건</small></span><span class="s">오늘 +5건</span></div>
-          <div class="stat"><span class="k">작성 가능</span><span class="v">96<small>건</small></span><span class="s">지금 쓸 수 있는 리뷰</span></div>
+          <div class="stat"><span class="k">작성한 리뷰</span><span class="v">103<small>건</small></span><span class="s">12/11 +5건</span></div>
+          <div class="stat"><span class="k">작성 가능</span><span class="v">97<small>건</small></span><span class="s">포미 토마토쥬스 새로 열림</span></div>
         </div>
 
         <div class="kv">
-          <div class="kv-row"><span class="kv-k">쿠팡체험단</span><span class="kv-v"><b>6일 연속 미선정</b> — 12/11 10:30 확인, "쿠팡체험단 상품이 없습니다"</span></div>
-          <div class="kv-row"><span class="kv-k">오늘 등록</span><span class="kv-v">별이오키즈 벨라 바지 멜란지 ★4(사진 5) · 블랙 ★5(사진 2) · 포미 토마토쥬스 ★5(사진 4) · 포멀비키즈 클렌저 ★5(사진 5) · 라보에이치 트리트먼트 ★3(사진 3)</span></div>
+          <div class="kv-row"><span class="kv-k">쿠팡체험단</span><span class="kv-v"><b>6일 연속 미선정</b> — 12/11 10:30 확인, "쿠팡체험단 상품이 없습니다" · 오늘 10:30 확인 예정</span></div>
+          <div class="kv-row"><span class="kv-k">12/11 등록</span><span class="kv-v">별이오키즈 벨라 바지 멜란지 ★4(사진 5) · 블랙 ★5(사진 2) · 포미 토마토쥬스 ★5(사진 4) · 포멀비키즈 클렌저 ★5(사진 5) · 라보에이치 트리트먼트 ★3(사진 3)</span></div>
         </div>
 
-        <p class="callout"><b>오늘·내일 21:00</b>은 리뷰할 제품 사진을 찍어 두는 시간이에요. 캠핑장비(가방·스태킹컵) · 아이옷 · 내옷 · 단열뽁뽁이 · 문풍지 · 아이내복 · 수면잠옷 · 소라게코코칩 · 고무장갑 · 키즈털신 · 남편바지 · 일리윤바디로션</p>
+        <p class="callout"><b>오늘(12/12) 21:00 사진찍기 알림 2차</b> 예정이에요. 어제 1차 알림을 보냈고 오늘 밤 9시에 한 번 더 알려드릴게요. 리뷰할 제품은 캠핑장비(가방·스태킹컵) · 아이옷 · 내옷 · 단열뽁뽁이 · 문풍지 · 아이내복 · 수면잠옷 · 소라게코코칩 · 고무장갑 · 키즈털신 · 남편바지 · 일리윤바디로션</p>
 
         <h3 style="font-size:12.5px;font-weight:800;margin:14px 0 0;color:var(--ink2)">배송 · 반품</h3>
         <div class="rows">
@@ -557,8 +566,8 @@ details.chk .cnt{font-size:11px;font-weight:800;color:var(--ink3);font-variant-n
           <summary>✓ 오늘 볼 일 <span class="cnt" id="cnt-coupang">0/3</span></summary>
           <ul class="checklist" data-store="parcel">
             <li><label><input type="checkbox" data-key="p1"><span>유라비 맨투맨 리뷰 사진 준비하기</span></label></li>
-            <li><label><input type="checkbox" data-key="p4"><span>포미 토마토쥬스 받으면 냉장 보관하고 리뷰 새로 쓰기</span></label></li>
-            <li><label><input type="checkbox" data-key="p5"><span>21:00 쿠팡 리뷰 제품 사진찍기 — 오늘·내일 밤 9시 알림</span></label></li>
+            <li><label><input type="checkbox" data-key="p4"><span>포미 토마토쥬스 750ml 6개(12/10 주문) 새 리뷰 — 사진·메모 보내주시면 500자로 쓸게요</span></label></li>
+            <li><label><input type="checkbox" data-key="p5"><span>오늘 21:00 쿠팡 사진찍기 알림(2차) — 리뷰할 제품 12가지</span></label></li>
           </ul>
         </details>
       </article>
@@ -687,11 +696,14 @@ details.chk .cnt{font-size:11px;font-weight:800;color:var(--ink3);font-variant-n
         <div class="card-h">
           <div>
             <p class="eyebrow">네이버 웹메일 · mail.naver.com</p>
-            <h2>메일 점검과 오늘 루틴<span class="small">12/11 06:48 아침 스캔 · 13:25 오후 점검 완료 · 19:20 저녁은 로그인 확인 필요</span></h2>
+            <h2>메일 점검과 오늘 루틴<span class="small">12/11 13:25 마지막 확인 · 로그인 세션 만료 · 월요일(12/14) 09:00 재시도</span></h2>
           </div>
-          <span class="stamp">안읽음 0</span>
+          <span class="stamp wait">세션 만료</span>
         </div>
 
+        <p class="callout gray" style="margin-top:0"><b>지금은 네이버 로그인 세션이 만료</b>돼 있어요. 주말에는 로그인을 시도하지 않고 <b>월요일(12/14) 09:00</b>에 다시 확인해요(예약됨). 아래 수치는 마지막으로 확인한 <b>12/11 13:25</b> 기준이에요.</p>
+
+        <h3 style="font-size:12.5px;font-weight:800;margin:13px 0 0;color:var(--ink2)">12/11 13:25 기준</h3>
         <div class="kv">
           <div class="kv-row"><span class="kv-k">받은메일함</span><span class="kv-v"><b>90통</b> · 안읽음 <b>0통</b></span></div>
           <div class="kv-row"><span class="kv-k">사람 발신</span><span class="kv-v"><b>0통</b> — 기다리는 답장은 없어요</span></div>
@@ -701,18 +713,16 @@ details.chk .cnt{font-size:11px;font-weight:800;color:var(--ink3);font-variant-n
 
         <p class="callout gray">2단계 인증을 켜지 않고 <b>웹메일(mail.naver.com)</b>로 확인하고 있어요. 메일은 읽기만 하고 읽음·삭제·이동은 하지 않아요.</p>
 
-        <h3 style="font-size:12.5px;font-weight:800;margin:14px 0 0;color:var(--ink2)">오늘의 정기 루틴</h3>
+        <h3 style="font-size:12.5px;font-weight:800;margin:14px 0 0;color:var(--ink2)">오늘(12/12 토)의 정기 루틴</h3>
         <div class="kv">
-          <div class="kv-row"><span class="kv-k">06:48</span><span class="kv-v">아침 메일·GitHub 스캔 <b>완료</b></span></div>
-          <div class="kv-row"><span class="kv-k">08:00</span><span class="kv-v">KB 모닝코멘트 + 경제·사회·연예 주요뉴스 10건 <b>완료</b></span></div>
-          <div class="kv-row"><span class="kv-k">09:00</span><span class="kv-v">인천 청약 확인 <b>완료</b>(09:15)</span></div>
-          <div class="kv-row"><span class="kv-k">10:00</span><span class="kv-v">네이버페이 클릭 포인트 <b>완료</b>(10:25, +45원)</span></div>
-          <div class="kv-row"><span class="kv-k">10:30</span><span class="kv-v">쿠팡체험단 확인 <b>완료</b> — 미선정(6일 연속)</span></div>
-          <div class="kv-row"><span class="kv-k">13:00</span><span class="kv-v">경품 응모·발표 확인 <b>완료</b> — 6건 응모, 누적 76건</span></div>
-          <div class="kv-row"><span class="kv-k">13:25</span><span class="kv-v">오후 메일 점검 <b>완료</b></span></div>
-          <div class="kv-row"><span class="kv-k">16:30</span><span class="kv-v">KB 장마감코멘트 <b>완료</b> — 코스피 5,064(-5.36%)</span></div>
-          <div class="kv-row"><span class="kv-k">19:20</span><span class="kv-v">저녁 메일·GitHub 점검 — GitHub <b>정상</b>(HTTP 200), 메일은 <b>네이버 로그인 세션 만료</b>로 확인 못 함</span></div>
-          <div class="kv-row"><span class="kv-k">21:00</span><span class="kv-v">쿠팡 리뷰 제품 사진찍기 알림 <b>예정</b></span></div>
+          <div class="kv-row"><span class="kv-k">06:48</span><span class="kv-v">아침 스캔 <b>완료</b> — GitHub 정상(HTTP 200), 메일은 세션 만료로 확인 못 함</span></div>
+          <div class="kv-row"><span class="kv-k">08:00</span><span class="kv-v">경제·사회·연예 주요뉴스 10건 <b>예정</b> · KB 모닝코멘트는 주말 휴장</span></div>
+          <div class="kv-row"><span class="kv-k">09:00</span><span class="kv-v">인천 청약 확인 <b>예정</b></span></div>
+          <div class="kv-row"><span class="kv-k">10:00</span><span class="kv-v">네이버페이 클릭 포인트 <b>예정</b></span></div>
+          <div class="kv-row"><span class="kv-k">10:30</span><span class="kv-v">쿠팡체험단 확인 <b>예정</b> — 6일 연속 미선정 중</span></div>
+          <div class="kv-row"><span class="kv-k">13:00</span><span class="kv-v">경품 응모·발표 확인 <b>예정</b> — 누적 76건</span></div>
+          <div class="kv-row"><span class="kv-k">16:30</span><span class="kv-v">KB 장마감코멘트 — <b>주말 휴장</b>, 다음은 월요일</span></div>
+          <div class="kv-row"><span class="kv-k">21:00</span><span class="kv-v">쿠팡 리뷰 제품 사진찍기 알림 <b>2차 예정</b></span></div>
           <div class="kv-row"><span class="kv-k">매시간</span><span class="kv-v">사람인 새 공고 감시 <b>진행 중</b> — 1시간마다 확인</span></div>
         </div>
       </article>
@@ -735,7 +745,7 @@ details.chk .cnt{font-size:11px;font-weight:800;color:var(--ink3);font-variant-n
           <div class="kv-row"><span class="kv-k">12/11 09:15</span><span class="kv-v">청약홈·LH <b>인천 신규 0건</b> · 정정 0건</span></div>
           <div class="kv-row"><span class="kv-k">iH</span><span class="kv-v">11일 만에 접속돼 <b>1건 확인</b> → <b>미지원으로 정리</b></span></div>
           <div class="kv-row"><span class="kv-k">구월6단지</span><span class="kv-v">구월아시아드선수촌6단지 공가세대 일반매각 — <b>미지원 정리 완료</b></span></div>
-          <div class="kv-row"><span class="kv-k">다음 확인</span><span class="kv-v"><b>12/12(토) 09:00</b></span></div>
+          <div class="kv-row"><span class="kv-k">다음 확인</span><span class="kv-v">오늘(12/12) <b>09:00 예정</b></span></div>
         </div>
 
         <p class="lead" style="margin-top:11px">지금은 지원 여부를 정할 청약이 없어요. 조건에 맞는 새 공고가 나오면 바로 여기에 올려 드릴게요.</p>
@@ -754,7 +764,7 @@ details.chk .cnt{font-size:11px;font-weight:800;color:var(--ink3);font-variant-n
   </main>
 
   <footer class="foot">
-    <p><b>띤띤</b>이 2026-12-11 17:30 기준으로 정리했어요.</p>
+    <p><b>띤띤</b>이 2026-12-12 07:00 기준으로 정리했어요.</p>
     <p>결제 · 입사지원 · 청약 신청 · 삭제는 직접 확인하신 뒤에만 진행해요. 개인정보 동의가 필요한 항목은 건너뛰어요.</p>
   </footer>
 </div>
