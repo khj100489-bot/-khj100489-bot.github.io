@@ -15,7 +15,7 @@
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="default">
 <title>나의 하루 · 띤띤 대시보드</title>
-<meta name="description" content="내가 맡긴 일을 한눈에 — 증시, 포인트, 경품, 쿠팡, 채용, 메일, 청약 (2026-12-16 08:05 기준)">
+<meta name="description" content="내가 맡긴 일을 한눈에 — 채용, 쿠팡, 경품, 메일, 청약 (2026-12-16 13:30 기준)">
 <style>
 :root{
   --bg:#F7F4EC; --paper:#FFFEFB; --paper2:#FBF8F0;
@@ -251,7 +251,7 @@ details.chk .cnt{font-size:11px;font-weight:800;color:var(--ink3);font-variant-n
       <span class="brand-mark" aria-hidden="true">ㄷ</span>
       <div>
         <h1>나의 하루</h1>
-        <p class="sub">12월 16일 수요일 · 13:35 기준</p>
+        <p class="sub">12월 16일 수요일 · 13:30 기준</p>
       </div>
     </div>
     <span class="live"><span class="dot" aria-hidden="true"></span>띤띤</span>
@@ -264,9 +264,9 @@ details.chk .cnt{font-size:11px;font-weight:800;color:var(--ink3);font-variant-n
       <span class="s">사람인 2 · 이메일 5 · 후보 0건</span>
     </div>
     <div class="cell">
-      <span class="k">네이버페이</span>
-      <span class="v">22,031<small>원</small></span>
-      <span class="s">12/14 +62원 · 12/15 로그인 차단</span>
+      <span class="k">쿠팡 리뷰</span>
+      <span class="v">24,643<small>점</small></span>
+      <span class="s">작성 가능 83건 · 작성한 119건</span>
     </div>
     <div class="cell">
       <span class="k">경품 응모</span>
@@ -276,318 +276,16 @@ details.chk .cnt{font-size:11px;font-weight:800;color:var(--ink3);font-variant-n
   </section>
 
   <nav class="tabbar" role="tablist" aria-label="오늘의 메뉴">
-    <button class="tab is-active" role="tab" id="tab-stock" aria-selected="true" aria-controls="panel-stock" data-tab="stock"><span class="em" aria-hidden="true">📈</span>증시</button>
-    <button class="tab" role="tab" id="tab-points" aria-selected="false" aria-controls="panel-points" data-tab="points"><span class="em" aria-hidden="true">🪙</span>포인트</button>
-    <button class="tab" role="tab" id="tab-gift" aria-selected="false" aria-controls="panel-gift" data-tab="gift"><span class="em" aria-hidden="true">🎁</span>경품<span class="cnt">110</span></button>
+    <button class="tab is-active" role="tab" id="tab-jobs" aria-selected="true" aria-controls="panel-jobs" data-tab="jobs"><span class="em" aria-hidden="true">💼</span>채용<span class="cnt">7</span></button>
     <button class="tab" role="tab" id="tab-coupang" aria-selected="false" aria-controls="panel-coupang" data-tab="coupang"><span class="em" aria-hidden="true">🛒</span>쿠팡<span class="cnt">5</span></button>
-    <button class="tab" role="tab" id="tab-jobs" aria-selected="false" aria-controls="panel-jobs" data-tab="jobs"><span class="em" aria-hidden="true">💼</span>채용<span class="cnt">7</span></button>
+    <button class="tab" role="tab" id="tab-gift" aria-selected="false" aria-controls="panel-gift" data-tab="gift"><span class="em" aria-hidden="true">🎁</span>경품<span class="cnt">110</span></button>
     <button class="tab" role="tab" id="tab-mail" aria-selected="false" aria-controls="panel-mail" data-tab="mail"><span class="em" aria-hidden="true">📧</span>메일<span class="cnt">0</span></button>
     <button class="tab" role="tab" id="tab-housing" aria-selected="false" aria-controls="panel-housing" data-tab="housing"><span class="em" aria-hidden="true">🏠</span>청약<span class="cnt">0</span></button>
   </nav>
 
   <main class="panels">
-
-    <!-- ================= 증시 ================= -->
-    <section class="panel is-active" id="panel-stock" role="tabpanel" aria-labelledby="tab-stock" data-panel="stock" tabindex="0">
-      <div class="card" style="padding:12px 14px 13px;margin-bottom:11px">
-        <div class="row-top">
-          <div>
-            <h3 style="font-size:13.2px">12/16 08:05 모닝코멘트가 도착했어요</h3>
-            <p class="role">아래는 오늘 아침 받은 <b>KB 모닝코멘트</b>예요. 다음 증시 코멘트는 오늘(12/16) <b>16:30 장마감코멘트</b>로 와요.</p>
-          </div>
-          <span class="stamp">모닝</span>
-        </div>
-      </div>
-
-      <article class="card">
-        <div class="card-h">
-          <div>
-            <p class="eyebrow">12/16 KB 리서치 모닝코멘트</p>
-            <h2>「AI 자금조달 우려에 미 증시↓」<span class="small">KB 원제 「오라클 호실적에도 하락세 연장」 · 12/15 마감 기준</span></h2>
-          </div>
-          <span class="stamp">08:00 완료</span>
-        </div>
-
-        <div class="quote">
-          <div class="quote-col">
-            <span class="q-lbl">S&amp;P500 · 12/15</span>
-            <strong class="q-val down">-1.30%</strong>
-            <span class="q-delta down">다우 -1.62%</span>
-          </div>
-          <div class="quote-col">
-            <span class="q-lbl">나스닥 · 12/15</span>
-            <strong class="q-val down">-0.87%</strong>
-            <span class="q-delta down">필라델피아 반도체 -0.5%</span>
-          </div>
-        </div>
-
-        <svg class="spark" viewBox="0 0 240 44" preserveAspectRatio="none" aria-hidden="true">
-          <defs>
-            <linearGradient id="fillDown" x1="0" y1="0" x2="0" y2="1">
-              <stop offset="0%" stop-color="#3B6FD4" stop-opacity=".04"/>
-              <stop offset="100%" stop-color="#3B6FD4" stop-opacity=".24"/>
-            </linearGradient>
-          </defs>
-          <polygon points="2,7 30,5 58,10 86,13 114,11 142,18 170,24 198,29 238,36 238,42 2,42" fill="url(#fillDown)"/>
-          <polyline points="2,7 30,5 58,10 86,13 114,11 142,18 170,24 198,29 238,36" fill="none" stroke="#3B6FD4" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
-          <circle cx="238" cy="36" r="3" fill="#3B6FD4"/>
-        </svg>
-
-        <p class="lead">오라클이 <b>호실적</b>을 냈는데도 <b>AI 자금조달 우려</b>가 이어지고, 11월 <b>근원 PPI(+0.4%)</b>가 예상을 웃돌며 <b>미 3대 지수가 하락</b>했어요. 같은 날 한국 증시는 <b>코스피 -2.36%</b>로 5,000선에 턱걸이했고, <b>코스닥은 +0.86%</b>로 올랐어요.</p>
-
-        <div class="kv">
-          <div class="kv-row"><span class="kv-k">미국 12/15</span><span class="kv-v">S&amp;P500 <b class="down">-1.30%</b> · 다우 <b class="down">-1.62%</b> · 나스닥 <b class="down">-0.87%</b> · 필라델피아 반도체 <b class="down">8,840.2 (-0.5%)</b></span></div>
-          <div class="kv-row"><span class="kv-k">한국 12/15</span><span class="kv-v">코스피 <b class="down">5,010 (-2.36%)</b> · 코스피200 <b class="down">-2.49%</b> · 코스닥 <b class="up">740 (+0.86%)</b></span></div>
-          <div class="kv-row"><span class="kv-k">아시아·유럽</span><span class="kv-v">니케이225 <b class="down">-0.83%</b> · 상해 <b class="down">-0.14%</b> · 홍콩 <b class="down">-0.92%</b> / DAX <b class="down">-0.85%</b> · FTSE100 <b class="down">-1.42%</b> · 유로스톡스 <b class="down">-1.10%</b></span></div>
-          <div class="kv-row"><span class="kv-k">채권</span><span class="kv-v">미 10년물 <b>4.83%</b> (-1bp) · 2년물 <b>4.68%</b> (-3bp)</span></div>
-          <div class="kv-row"><span class="kv-k">환율·원자재</span><span class="kv-v">달러 인덱스 <b>105.80</b> (-0.1%) · WTI <b>76.1달러</b> (-1.9%) · 금 <b>3,716.1달러</b> (+1.3%)</span></div>
-        </div>
-
-        <ul class="bul">
-          <li><b>하락 이유</b> — 오라클 호실적에도 <b>AI 자금조달 우려</b>로 투자심리 위축이 이어졌어요. 11월 PPI는 <b>-0.1%</b>(MoM)였지만 <b>근원 PPI +0.4%</b>로 예상 상회, <b>윌리엄스 연은 총재</b>도 내년 추가 인상 가능성을 시사했어요</li>
-          <li><b>엔비디아 -3.6%</b> — 미 수출허용 기준에 맞는 <b>저사양 대중 수출 칩까지 출하 중단</b>. 주가는 <b>고점 대비 절반 수준</b>으로 내려왔어요</li>
-          <li><b>반등한 종목</b> — <b>앤트로픽 +4.9%</b>(대규모 보호예수 해제에도 강세) · <b>테슬라 +1.0%</b>(자율주행 FSD의 EU 판매 승인 획득)</li>
-          <li><b>중국</b> — 11월 <b>산업생산·소매판매·고정자산투자</b> 부진으로 소폭 하락</li>
-          <li><b>유럽</b> — 부진한 경제지표와 금리 불확실성 속 <b>은행·에너지</b> 중심 약세. <b>독일 ZEW 투자심리지수</b>가 큰 폭 하락</li>
-          <li><b>오늘(12/16)</b> — 미 11월 <b>소매판매</b>·<b>산업생산</b>, 12월 <b>S&amp;P 글로벌 종합 PMI(잠정)</b> 발표. 내일(12/17)은 ECB·BOE 회의가 있어요</li>
-        </ul>
-
-        <a class="btn" href="https://kbthink.com/investment/today-pick/2612/261216-1.html" target="_blank" rel="noopener noreferrer">KB 원문 보기 ↗</a>
-      </article>
-    </section>
-
-    <!-- ================= 포인트 ================= -->
-    <section class="panel" id="panel-points" role="tabpanel" aria-labelledby="tab-points" data-panel="points" tabindex="0">
-      <article class="card">
-        <div class="card-h">
-          <div>
-            <p class="eyebrow">네이버페이 클릭 포인트 · 12/14 마지막 확인</p>
-            <h2>잔액과 12/14 적립<span class="small">12/14 10:45 확인 · 5건 +62원</span></h2>
-          </div>
-          <span class="stamp">+62원</span>
-        </div>
-
-        <p class="big">22,031<small>원</small><span class="delta down" style="color:var(--up)">+62</span></p>
-
-        <div class="kv">
-          <div class="kv-row"><span class="kv-k">12/14 적립</span><span class="kv-v"><b>5건 +62원</b> — 삼성증권 IRP 15원 · 카누 15원 · DB손해보험 15원 · KB손해보험 15원 · 기타 2원</span></div>
-          <div class="kv-row"><span class="kv-k">12/15</span><span class="kv-v"><b>0원(로그인 차단)</b> — QR 로그인까지 했지만 네이버가 "이 환경에서는 로그인할 수 없어요"로 막아 오늘은 건너뛰었어요. 다음 실행 12/16 10:00</span></div>
-          <div class="kv-row"><span class="kv-k">네이버페이 머니</span><span class="kv-v"><b>7,270원</b></span></div>
-          <div class="kv-row"><span class="kv-k">12월 누적</span><span class="kv-v"><b>18,227원</b> 적립(12/11 기록) + 그 뒤 <b>162원</b></span></div>
-        </div>
-
-        <ul class="bul">
-          <li>15원 캠페인 30건을 모두 확인했고, 나머지는 <b>캠페인당 1회</b>라 이미 적립 완료 상태예요.</li>
-          <li>1원 스토어 오퍼는 광고 페이지가 바뀌어 확인이 안 돼 이번엔 건너뛰었어요.</li>
-          <li>12/11 기록은 <b>21,869원</b>이었고, 그사이 <b>100원</b>이 더 적립돼 12/14 시작 잔액이 <b>21,969원</b>. 여기에 클릭 <b>+62원</b>이 붙어 <b>22,031원</b>이 됐어요.</li>
-        </ul>
-
-        <p class="callout"><b>고객확인 재이행</b> 기한이 <b>12/19 전후</b>예요(11/19 안내 메일 기준). 네이버페이 → 설정(⚙️) → 고객확인제도 관리에서 개인정보·직업정보·본인확인을 입력하시면 돼요.</p>
-        <p class="callout gray">클릭 포인트에서 <b>개인정보 수집·이용 동의, 제3자 제공, 설문 제출</b>이 필요한 항목은 건너뛰어요. 고객확인은 제도상 필요한 본인 확인이라 따로 알려드려요.</p>
-
-        <details class="more">
-          <summary>최근 적립 기록</summary>
-          <div class="body">
-            <ul class="bul">
-              <li><b>12/14</b> — 클릭 5건 <b>+62원</b>(삼성증권 IRP·카누·DB손해보험·KB손해보험 각 15원 · 기타 2원)</li>
-              <li><b>12/9</b> — 클릭 8건 <b>+9원</b>(스토어 5곳 각 1원 · 즉시적립 1원 · 금융보험 2원 · 클릭 미션 1원)</li>
-              <li><b>12/8</b> — 클릭 6건 <b>+16원</b>(신차·시승 10원 · 증권소식 2원 · 스토어 3곳·즉시적립 각 1원)</li>
-              <li><b>12/7</b> — 텍스트 리뷰 1건 <b>+50원</b>(사진이 없어 50원으로 적립) · 구매확정 1건 <b>+796원</b> · 결제 적립 4건 <b>+6,079원</b> · 리뷰 8건 <b>+750원</b></li>
-              <li><b>12/7</b> — 트립닷컴 직연동 프로모션 <b>+8,921원</b>(이벤트 적립 100%)</li>
-              <li>현장결제 「포인트 뽑기」 8건은 결제 직후 모두 지급 완료(합 20원)예요.</li>
-            </ul>
-          </div>
-        </details>
-
-        <details class="chk">
-          <summary>✓ 오늘 볼 일 <span class="cnt" id="cnt-points">0/2</span></summary>
-          <ul class="checklist" data-store="points">
-            <li><label><input type="checkbox" data-key="o4"><span>네이버페이 고객확인 재이행 — 12/19 전후까지, 설정 → 고객확인제도 관리</span></label></li>
-            <li><label><input type="checkbox" data-key="o2"><span>클릭 포인트에서 개인정보 동의 항목은 건너뛰었는지 확인하기</span></label></li>
-          </ul>
-        </details>
-      </article>
-    </section>
-
-    <!-- ================= 경품 ================= -->
-    <section class="panel" id="panel-gift" role="tabpanel" aria-labelledby="tab-gift" data-panel="gift" tabindex="0">
-      <article class="card">
-        <div class="card-h">
-          <div>
-            <p class="eyebrow">공공·대기업 경품 · 매일 13:00</p>
-            <h2>누적 응모와 최근 응모<span class="small">12/16 13:35 · 6건 응모 완료</span></h2>
-          </div>
-          <span class="stamp">110건</span>
-        </div>
-
-        <p class="big">110<small>건</small><span class="delta" style="color:var(--terra)">12/16 +6</span></p>
-
-        <h3 style="font-size:12.5px;font-weight:800;margin:14px 0 0;color:var(--ink2)">12/16 응모한 6건</h3>
-        <div class="rows">
-          <a class="row" href="https://form.naver.com/response/5dv1vN0sTd3" target="_blank" rel="noopener noreferrer">
-            <div class="row-top">
-              <div>
-                <h3>부산시설공단</h3>
-                <p class="role">BISCO 새로고침 적극행정 우수사례 시민투표 (4건 선택)</p>
-              </div>
-              <span class="tag done">응모 완료</span>
-            </div>
-            <p class="meta"><span>🎁 커피 100명</span><span>마감 12/16</span><span>발표 미표기</span></p>
-          </a>
-          <a class="row" href="https://docs.google.com/forms/d/e/1FAIpQLScnrvaqq-wjelfeJ53YPrQrDQRKMIWcBOvY_xCvhhvHOEQauw/viewform" target="_blank" rel="noopener noreferrer">
-            <div class="row-top">
-              <div>
-                <h3>대구시마을공동체만들기지원센터</h3>
-                <p class="role">웹진 달팽이 95호 독자퀴즈 (정답 ④ 성동구 탐방)</p>
-              </div>
-              <span class="tag done">응모 완료</span>
-            </div>
-            <p class="meta"><span>🎁 커피 15명</span><span>마감 12/16</span><span>발표 12/17</span></p>
-          </a>
-          <a class="row" href="https://form.naver.com/response/aAoXQowT89" target="_blank" rel="noopener noreferrer">
-            <div class="row-top">
-              <div>
-                <h3>한국보훈복지의료공단</h3>
-                <p class="role">핵심가치 초성 퀴즈 (정답 존경과 예우)</p>
-              </div>
-              <span class="tag done">응모 완료</span>
-            </div>
-            <p class="meta"><span>🎁 커피 25명</span><span>마감 12/18</span><span>발표 12/24</span></p>
-          </a>
-          <a class="row" href="https://docs.google.com/forms/d/e/1FAIpQLSdCVtpL0UHIppmQTRVuVyz4v3RgSk8lBS0HICWlIVL49G47-Q/viewform" target="_blank" rel="noopener noreferrer">
-            <div class="row-top">
-              <div>
-                <h3>부산항만공사</h3>
-                <p class="role">2026년도 부산항 10대 성과 대국민 투표 (3건 선택)</p>
-              </div>
-              <span class="tag done">응모 완료</span>
-            </div>
-            <p class="meta"><span>🎁 커피 100명</span><span>마감 미표기</span><span>발표 미표기</span></p>
-          </a>
-          <a class="row" href="https://www.mediastat.or.kr/kor/event/EventPage.html" target="_blank" rel="noopener noreferrer">
-            <div class="row-top">
-              <div>
-                <h3>정보통신정책연구원(KISDI)</h3>
-                <p class="role">방송통계 OX 퀴즈 이벤트 (12월 · 정답 O)</p>
-              </div>
-              <span class="tag done">응모 완료</span>
-            </div>
-            <p class="meta"><span>🎁 치킨 3만원 204명</span><span>마감 12/21</span><span>발표 미표기</span></p>
-          </a>
-          <a class="row" href="https://form.naver.com/response/A6zFJ0uUTg3" target="_blank" rel="noopener noreferrer">
-            <div class="row-top">
-              <div>
-                <h3>하나자산운용</h3>
-                <p class="role">2026 펀드대상 올해의 혁신ETF 수상 기념 퀴즈 (정답 ①)</p>
-              </div>
-              <span class="tag done">응모 완료</span>
-            </div>
-            <p class="meta"><span>🎁 메가커피 200명</span><span>마감 12/18</span><span>발표 2027-01-08</span></p>
-          </a>
-        </div>
-        <p class="lead" style="margin-top:9px;font-size:11.5px;color:var(--ink3)">제목을 누르면 그 이벤트 페이지로 열려요. 6건 모두 제출 완료 화면까지 확인했어요.</p>
-        <p class="callout"><b>12/16 발표 4건 결과</b> — 질병관리청 톡 터놓고(50명)는 공개 명단 이메일에 <b>khj100089가 없어 미당첨</b>, 사이언스올 하반기 만족도(210명)와 새해 인사말 어드벤트(100명)도 명단 대조 결과 <b>미당첨</b>이에요. 대구교통공사 시민투표·행안부 AI 민주정부 OX는 <b>개별 문자 안내</b> 방식이라 문자·스팸함 확인이 필요해요.</p>
-
-
-        <h3 style="font-size:12.5px;font-weight:800;margin:15px 0 0;color:var(--ink2)">발표 확인</h3>
-        <div class="kv">
-          <div class="kv-row"><span class="kv-k">12/16 확정</span><span class="kv-v">질병관리청 톡(명단 50명 이메일 대조)·사이언스올 하반기 만족도(210명)·새해 인사말 어드벤트(100명) — <b>모두 미당첨</b></span></div>
-          <div class="kv-row"><span class="kv-k">12/16 미확인</span><span class="kv-v">대구교통공사 시민투표·행안부 AI 민주정부 OX·광산구 SNS 만족도 — 공개 명단 없음, <b>개별 문자 확인 필요</b></span></div>
-          <div class="kv-row"><span class="kv-k">다음 발표</span><span class="kv-v">12/17 달팽이 95호·대구 동구 SNS / 12/18 국가기록원·행안부 풍수해 OX / 12/21 방송통계 OX·영상물등급위원회 / 12/24 보훈공단</span></div>
-        </div>
-
-        <details class="more">
-          <summary>응모 기준과 개인정보 범위</summary>
-          <div class="body">
-            <ul class="bul">
-              <li>공공기관·지자체·대기업의 <b>공식 웹 설문·온라인 퀴즈</b>만 응모해요. 사설 보험·대출 DB 수집, 지인 태그, 본인인증·로그인 필수는 빼요.</li>
-              <li>마감 임박 → 생활가전·상품권·모바일 기프티콘(커피·치킨 등) 순서로 골라요. 그 외 품목은 응모 전에 한 번 더 확인해요.</li>
-              <li>내는 개인정보는 <b>경품 발송용 성명·연락처</b>뿐이고, 발송 대행사 위탁(제3자 제공)은 허용 범위예요. 마케팅 수신 동의는 하지 않아요.</li>
-            </ul>
-          </div>
-        </details>
-      </article>
-    </section>
-
-    <!-- ================= 쿠팡 ================= -->
-    <section class="panel" id="panel-coupang" role="tabpanel" aria-labelledby="tab-coupang" data-panel="coupang" tabindex="0">
-      <article class="card">
-        <div class="card-h">
-          <div>
-            <p class="eyebrow">쿠팡 리뷰 · 12/16 06:52 확인</p>
-            <h2>12/16 06:52 확인 · +104점<span class="small">새로 등록한 리뷰 0건 · 12/14에 등록한 16건 누적 +9,853점 · 도움 18명</span></h2>
-          </div>
-          <span class="stamp">+104점</span>
-        </div>
-
-        <div class="stats">
-          <div class="stat"><span class="k">리뷰 점수</span><span class="v">24,643<small>점</small></span><span class="s">12/15 24,539 → +104점</span></div>
-          <div class="stat"><span class="k">작성한 리뷰</span><span class="v">119<small>건</small></span><span class="s">103 → 12/14 16건 · 변동 없음</span></div>
-          <div class="stat"><span class="k">작성 가능</span><span class="v">83<small>건</small></span><span class="s">83건 그대로 · 새로 열린 0건</span></div>
-          <div class="stat"><span class="k">랭킹</span><span class="v">267,399<small>등</small></span><span class="s">도움 18명(+2) · 12/13 308,983에서 41,584↑</span></div>
-        </div>
-
-        <div class="kv">
-          <div class="kv-row"><span class="kv-k">12/14 등록</span><span class="kv-v">오전 4건 <b>+2,503점</b> — 핀 코코칩 <b>+675점</b>(★5·사진 6) · 캠핑가방 <b>+605점</b>(★5·사진 5) · 키즈털신 <b>+670점</b>(★5·사진 6) · 창틈막이 <b>+553점</b>(★5·사진 4) / 이후 7건 <b>+3,989점</b> — 문풍지 2건 · 단열뽁뽁이 · 니트 · 맨투맨 · 수면조끼 등 / 마지막 4건 <b>+2,896점</b> — 아동 내복 세트 120(노랑·하늘·연두) <b>+2,251점</b> ★5·사진 8장씩, 뽁순이 6중 단열 뽁뽁이(10/22 주문) <b>+645점</b> ★5·사진 5장·본문 534자 / 빨간 남방 1건 <b>+465점</b> — 이유몽 아동 루즈핏 카라 스티치 긴팔 셔츠(레드 130) ★5·사진 2장·본문 484자</span></div>
-          <div class="kv-row"><span class="kv-k">새로 열린 리뷰</span><span class="kv-v"><b>컬러힐 미니 쿠션 요가매트</b>(그레이 · 250×600×20mm · 1개) — 12/14 주문 7,820원, 12/15 새벽 배송완료로 <b>리뷰 1건이 열렸어요</b></span></div>
-          <div class="kv-row"><span class="kv-k">남은 후보</span><span class="kv-v"><b>차일드라이프 액상 비타민C</b>(12/12 도착), <b>포미 토마토쥬스</b> 750ml 6개(12/10 주문). 사진·메모 주시면 500자 리뷰로 바로 써 둘게요</span></div>
-          <div class="kv-row"><span class="kv-k">쿠팡체험단</span><span class="kv-v"><b>10일 연속 미선정</b> — 12/15 10:34 확인, "쿠팡체험단 상품이 없습니다"</span></div>
-        </div>
-
-        <p class="callout">12/14에 맡겨 주신 <b>16건</b>을 등록한 뒤로 리뷰 점수는 <b>24,643점</b>, 작성한 리뷰는 <b>119건</b>이에요. 12/15~16에 새로 등록한 리뷰는 없고 작성 가능도 <b>83건</b> 그대로예요. 오늘 늘어난 <b>+104점·도움 +2명</b>은 리뷰 등록이 아닌 다른 활동에서 온 것으로 보여요. <b>차일드라이프 비타민C</b>·<b>포미 토마토쥬스</b>·<b>컬러힐 요가매트</b> 사진과 메모를 보내 주시면 500자 리뷰로 바로 써 둘게요.</p>
-
-        <h3 style="font-size:12.5px;font-weight:800;margin:14px 0 0;color:var(--ink2)">배송 · 반품</h3>
-        <div class="rows">
-          <div class="row">
-            <div class="row-top">
-              <div>
-                <h3>컬러힐 미니 쿠션 요가매트 (그레이)</h3>
-                <p class="role">12/14 주문 · 12/15 새벽 배송완료 · 문앞 전달 · 리뷰 작성 가능</p>
-              </div>
-              <span class="tag">리뷰 작성 가능</span>
-            </div>
-            <p class="meta"><span>💰 7,820원</span><span>250×600×20mm · 1개</span><span>리뷰관리 → 리뷰 작성하기</span></p>
-          </div>
-          <div class="row">
-            <div class="row-top">
-              <div>
-                <h3>차일드라이프 액상 비타민 C 오렌지맛 118ml 2개</h3>
-                <p class="role">12/12 주문 · 12/12(토) 도착 · 리뷰 작성 가능</p>
-              </div>
-              <span class="tag">리뷰 작성 가능</span>
-            </div>
-            <p class="meta"><span>💰 26,180원</span><span>리뷰관리 → 리뷰 작성하기</span></p>
-          </div>
-          <div class="row">
-            <div class="row-top">
-              <div>
-                <h3>바오밥나무 아동 스코어 조거팬츠</h3>
-                <p class="role">리콜 안내 2통(11.12) · 12/9 직접 접수 결정 · ㈜그루비디자인 폼에서 수선 비희망·환불 희망으로 접수 (CS 010-8297-9020, 10~17시)</p>
-              </div>
-              <span class="tag">직접 접수</span>
-            </div>
-            <p class="meta">주문번호 대시보드에서 확인</p>
-          </div>
-        </div>
-
-        <details class="more">
-          <summary>리뷰 쓰는 원칙</summary>
-          <div class="body">내돈내산, 사람이 직접 쓴 것처럼 자연스러운 말투로 500자 내외로 써요. 특수문자 <b>'</b> <b>"</b> <b>·</b> <b>&amp;</b>는 넣지 않아요(쿠팡 화면에서 깨져 보여요). 결제·주문은 말씀하시기 전에는 하지 않아요.</div>
-        </details>
-
-        <details class="chk">
-          <summary>✓ 오늘 볼 일 <span class="cnt" id="cnt-coupang">0/3</span></summary>
-          <ul class="checklist" data-store="parcel">
-            <li><label><input type="checkbox" data-key="p7"><span>컬러힐 미니 쿠션 요가매트(오늘 도착) 새 리뷰 — 사진·메모 보내주시면 500자로 쓸게요</span></label></li>
-            <li><label><input type="checkbox" data-key="p6"><span>차일드라이프 비타민C(12/12 도착) 새 리뷰 — 사진·메모 보내주시면 500자로 쓸게요</span></label></li>
-            <li><label><input type="checkbox" data-key="p4"><span>포미 토마토쥬스 750ml 6개(12/10 주문) 새 리뷰 — 사진·메모 보내주시면 500자로 쓸게요</span></label></li>
-          </ul>
-        </details>
-      </article>
-    </section>
-
     <!-- ================= 채용 ================= -->
-    <section class="panel" id="panel-jobs" role="tabpanel" aria-labelledby="tab-jobs" data-panel="jobs" tabindex="0">
+    <section class="panel is-active" id="panel-jobs" role="tabpanel" aria-labelledby="tab-jobs" data-panel="jobs" tabindex="0">
       <article class="card">
         <div class="card-h">
           <div>
@@ -706,6 +404,183 @@ details.chk .cnt{font-size:11px;font-weight:800;color:var(--ink3);font-variant-n
       </article>
     </section>
 
+    <!-- ================= 쿠팡 ================= -->
+    <section class="panel" id="panel-coupang" role="tabpanel" aria-labelledby="tab-coupang" data-panel="coupang" tabindex="0">
+      <article class="card">
+        <div class="card-h">
+          <div>
+            <p class="eyebrow">쿠팡 리뷰 · 12/16 06:52 확인</p>
+            <h2>12/16 06:52 확인 · +104점<span class="small">새로 등록한 리뷰 0건 · 12/14에 등록한 16건 누적 +9,853점 · 도움 18명</span></h2>
+          </div>
+          <span class="stamp">+104점</span>
+        </div>
+
+        <div class="stats">
+          <div class="stat"><span class="k">리뷰 점수</span><span class="v">24,643<small>점</small></span><span class="s">12/15 24,539 → +104점</span></div>
+          <div class="stat"><span class="k">작성한 리뷰</span><span class="v">119<small>건</small></span><span class="s">103 → 12/14 16건 · 변동 없음</span></div>
+          <div class="stat"><span class="k">작성 가능</span><span class="v">83<small>건</small></span><span class="s">83건 그대로 · 새로 열린 0건</span></div>
+          <div class="stat"><span class="k">랭킹</span><span class="v">267,399<small>등</small></span><span class="s">도움 18명(+2) · 12/13 308,983에서 41,584↑</span></div>
+        </div>
+
+        <div class="kv">
+          <div class="kv-row"><span class="kv-k">12/14 등록</span><span class="kv-v">오전 4건 <b>+2,503점</b> — 핀 코코칩 <b>+675점</b>(★5·사진 6) · 캠핑가방 <b>+605점</b>(★5·사진 5) · 키즈털신 <b>+670점</b>(★5·사진 6) · 창틈막이 <b>+553점</b>(★5·사진 4) / 이후 7건 <b>+3,989점</b> — 문풍지 2건 · 단열뽁뽁이 · 니트 · 맨투맨 · 수면조끼 등 / 마지막 4건 <b>+2,896점</b> — 아동 내복 세트 120(노랑·하늘·연두) <b>+2,251점</b> ★5·사진 8장씩, 뽁순이 6중 단열 뽁뽁이(10/22 주문) <b>+645점</b> ★5·사진 5장·본문 534자 / 빨간 남방 1건 <b>+465점</b> — 이유몽 아동 루즈핏 카라 스티치 긴팔 셔츠(레드 130) ★5·사진 2장·본문 484자</span></div>
+          <div class="kv-row"><span class="kv-k">새로 열린 리뷰</span><span class="kv-v"><b>컬러힐 미니 쿠션 요가매트</b>(그레이 · 250×600×20mm · 1개) — 12/14 주문 7,820원, 12/15 새벽 배송완료로 <b>리뷰 1건이 열렸어요</b></span></div>
+          <div class="kv-row"><span class="kv-k">남은 후보</span><span class="kv-v"><b>차일드라이프 액상 비타민C</b>(12/12 도착), <b>포미 토마토쥬스</b> 750ml 6개(12/10 주문). 사진·메모 주시면 500자 리뷰로 바로 써 둘게요</span></div>
+          <div class="kv-row"><span class="kv-k">쿠팡체험단</span><span class="kv-v"><b>11일 연속 미선정</b> — 12/16 10:34 확인, "쿠팡체험단 상품이 없습니다"</span></div>
+        </div>
+
+        <p class="callout">12/14에 맡겨 주신 <b>16건</b>을 등록한 뒤로 리뷰 점수는 <b>24,643점</b>, 작성한 리뷰는 <b>119건</b>이에요. 12/15~16에 새로 등록한 리뷰는 없고 작성 가능도 <b>83건</b> 그대로예요. 오늘 늘어난 <b>+104점·도움 +2명</b>은 리뷰 등록이 아닌 다른 활동에서 온 것으로 보여요. <b>차일드라이프 비타민C</b>·<b>포미 토마토쥬스</b>·<b>컬러힐 요가매트</b> 사진과 메모를 보내 주시면 500자 리뷰로 바로 써 둘게요.</p>
+
+        <h3 style="font-size:12.5px;font-weight:800;margin:14px 0 0;color:var(--ink2)">배송 · 반품</h3>
+        <div class="rows">
+          <div class="row">
+            <div class="row-top">
+              <div>
+                <h3>컬러힐 미니 쿠션 요가매트 (그레이)</h3>
+                <p class="role">12/14 주문 · 12/15 새벽 배송완료 · 문앞 전달 · 리뷰 작성 가능</p>
+              </div>
+              <span class="tag">리뷰 작성 가능</span>
+            </div>
+            <p class="meta"><span>💰 7,820원</span><span>250×600×20mm · 1개</span><span>리뷰관리 → 리뷰 작성하기</span></p>
+          </div>
+          <div class="row">
+            <div class="row-top">
+              <div>
+                <h3>차일드라이프 액상 비타민 C 오렌지맛 118ml 2개</h3>
+                <p class="role">12/12 주문 · 12/12(토) 도착 · 리뷰 작성 가능</p>
+              </div>
+              <span class="tag">리뷰 작성 가능</span>
+            </div>
+            <p class="meta"><span>💰 26,180원</span><span>리뷰관리 → 리뷰 작성하기</span></p>
+          </div>
+          <div class="row">
+            <div class="row-top">
+              <div>
+                <h3>바오밥나무 아동 스코어 조거팬츠</h3>
+                <p class="role">리콜 안내 2통(11.12) · 12/9 직접 접수 결정 · ㈜그루비디자인 폼에서 수선 비희망·환불 희망으로 접수 (CS 010-8297-9020, 10~17시)</p>
+              </div>
+              <span class="tag">직접 접수</span>
+            </div>
+            <p class="meta">주문번호 대시보드에서 확인</p>
+          </div>
+        </div>
+
+        <details class="more">
+          <summary>리뷰 쓰는 원칙</summary>
+          <div class="body">내돈내산, 사람이 직접 쓴 것처럼 자연스러운 말투로 500자 내외로 써요. 특수문자 <b>'</b> <b>"</b> <b>·</b> <b>&amp;</b>는 넣지 않아요(쿠팡 화면에서 깨져 보여요). 결제·주문은 말씀하시기 전에는 하지 않아요.</div>
+        </details>
+
+        <details class="chk">
+          <summary>✓ 오늘 볼 일 <span class="cnt" id="cnt-coupang">0/3</span></summary>
+          <ul class="checklist" data-store="parcel">
+            <li><label><input type="checkbox" data-key="p7"><span>컬러힐 미니 쿠션 요가매트(오늘 도착) 새 리뷰 — 사진·메모 보내주시면 500자로 쓸게요</span></label></li>
+            <li><label><input type="checkbox" data-key="p6"><span>차일드라이프 비타민C(12/12 도착) 새 리뷰 — 사진·메모 보내주시면 500자로 쓸게요</span></label></li>
+            <li><label><input type="checkbox" data-key="p4"><span>포미 토마토쥬스 750ml 6개(12/10 주문) 새 리뷰 — 사진·메모 보내주시면 500자로 쓸게요</span></label></li>
+          </ul>
+        </details>
+      </article>
+    </section>
+
+    <!-- ================= 경품 ================= -->
+    <section class="panel" id="panel-gift" role="tabpanel" aria-labelledby="tab-gift" data-panel="gift" tabindex="0">
+      <article class="card">
+        <div class="card-h">
+          <div>
+            <p class="eyebrow">공공·대기업 경품 · 매일 13:00</p>
+            <h2>누적 응모와 최근 응모<span class="small">12/16 13:35 · 6건 응모 완료</span></h2>
+          </div>
+          <span class="stamp">110건</span>
+        </div>
+
+        <p class="big">110<small>건</small><span class="delta" style="color:var(--terra)">12/16 +6</span></p>
+
+        <h3 style="font-size:12.5px;font-weight:800;margin:14px 0 0;color:var(--ink2)">12/16 응모한 6건</h3>
+        <div class="rows">
+          <a class="row" href="https://form.naver.com/response/5dv1vN0sTd3" target="_blank" rel="noopener noreferrer">
+            <div class="row-top">
+              <div>
+                <h3>부산시설공단</h3>
+                <p class="role">BISCO 새로고침 적극행정 우수사례 시민투표 (4건 선택)</p>
+              </div>
+              <span class="tag done">응모 완료</span>
+            </div>
+            <p class="meta"><span>🎁 커피 100명</span><span>마감 12/16</span><span>발표 미표기</span></p>
+          </a>
+          <a class="row" href="https://docs.google.com/forms/d/e/1FAIpQLScnrvaqq-wjelfeJ53YPrQrDQRKMIWcBOvY_xCvhhvHOEQauw/viewform" target="_blank" rel="noopener noreferrer">
+            <div class="row-top">
+              <div>
+                <h3>대구시마을공동체만들기지원센터</h3>
+                <p class="role">웹진 달팽이 95호 독자퀴즈 (정답 ④ 성동구 탐방)</p>
+              </div>
+              <span class="tag done">응모 완료</span>
+            </div>
+            <p class="meta"><span>🎁 커피 15명</span><span>마감 12/16</span><span>발표 12/17</span></p>
+          </a>
+          <a class="row" href="https://form.naver.com/response/aAoXQowT89" target="_blank" rel="noopener noreferrer">
+            <div class="row-top">
+              <div>
+                <h3>한국보훈복지의료공단</h3>
+                <p class="role">핵심가치 초성 퀴즈 (정답 존경과 예우)</p>
+              </div>
+              <span class="tag done">응모 완료</span>
+            </div>
+            <p class="meta"><span>🎁 커피 25명</span><span>마감 12/18</span><span>발표 12/24</span></p>
+          </a>
+          <a class="row" href="https://docs.google.com/forms/d/e/1FAIpQLSdCVtpL0UHIppmQTRVuVyz4v3RgSk8lBS0HICWlIVL49G47-Q/viewform" target="_blank" rel="noopener noreferrer">
+            <div class="row-top">
+              <div>
+                <h3>부산항만공사</h3>
+                <p class="role">2026년도 부산항 10대 성과 대국민 투표 (3건 선택)</p>
+              </div>
+              <span class="tag done">응모 완료</span>
+            </div>
+            <p class="meta"><span>🎁 커피 100명</span><span>마감 미표기</span><span>발표 미표기</span></p>
+          </a>
+          <a class="row" href="https://www.mediastat.or.kr/kor/event/EventPage.html" target="_blank" rel="noopener noreferrer">
+            <div class="row-top">
+              <div>
+                <h3>정보통신정책연구원(KISDI)</h3>
+                <p class="role">방송통계 OX 퀴즈 이벤트 (12월 · 정답 O)</p>
+              </div>
+              <span class="tag done">응모 완료</span>
+            </div>
+            <p class="meta"><span>🎁 치킨 3만원 204명</span><span>마감 12/21</span><span>발표 미표기</span></p>
+          </a>
+          <a class="row" href="https://form.naver.com/response/A6zFJ0uUTg3" target="_blank" rel="noopener noreferrer">
+            <div class="row-top">
+              <div>
+                <h3>하나자산운용</h3>
+                <p class="role">2026 펀드대상 올해의 혁신ETF 수상 기념 퀴즈 (정답 ①)</p>
+              </div>
+              <span class="tag done">응모 완료</span>
+            </div>
+            <p class="meta"><span>🎁 메가커피 200명</span><span>마감 12/18</span><span>발표 2027-01-08</span></p>
+          </a>
+        </div>
+        <p class="lead" style="margin-top:9px;font-size:11.5px;color:var(--ink3)">제목을 누르면 그 이벤트 페이지로 열려요. 6건 모두 제출 완료 화면까지 확인했어요.</p>
+        <p class="callout"><b>12/16 발표 4건 결과</b> — 질병관리청 톡 터놓고(50명)는 공개 명단 이메일에 <b>khj100089가 없어 미당첨</b>, 사이언스올 하반기 만족도(210명)와 새해 인사말 어드벤트(100명)도 명단 대조 결과 <b>미당첨</b>이에요. 대구교통공사 시민투표·행안부 AI 민주정부 OX는 <b>개별 문자 안내</b> 방식이라 문자·스팸함 확인이 필요해요.</p>
+
+
+        <h3 style="font-size:12.5px;font-weight:800;margin:15px 0 0;color:var(--ink2)">발표 확인</h3>
+        <div class="kv">
+          <div class="kv-row"><span class="kv-k">12/16 확정</span><span class="kv-v">질병관리청 톡(명단 50명 이메일 대조)·사이언스올 하반기 만족도(210명)·새해 인사말 어드벤트(100명) — <b>모두 미당첨</b></span></div>
+          <div class="kv-row"><span class="kv-k">12/16 미확인</span><span class="kv-v">대구교통공사 시민투표·행안부 AI 민주정부 OX·광산구 SNS 만족도 — 공개 명단 없음, <b>개별 문자 확인 필요</b></span></div>
+          <div class="kv-row"><span class="kv-k">다음 발표</span><span class="kv-v">12/17 달팽이 95호·대구 동구 SNS / 12/18 국가기록원·행안부 풍수해 OX / 12/21 방송통계 OX·영상물등급위원회 / 12/24 보훈공단</span></div>
+        </div>
+
+        <details class="more">
+          <summary>응모 기준과 개인정보 범위</summary>
+          <div class="body">
+            <ul class="bul">
+              <li>공공기관·지자체·대기업의 <b>공식 웹 설문·온라인 퀴즈</b>만 응모해요. 사설 보험·대출 DB 수집, 지인 태그, 본인인증·로그인 필수는 빼요.</li>
+              <li>마감 임박 → 생활가전·상품권·모바일 기프티콘(커피·치킨 등) 순서로 골라요. 그 외 품목은 응모 전에 한 번 더 확인해요.</li>
+              <li>내는 개인정보는 <b>경품 발송용 성명·연락처</b>뿐이고, 발송 대행사 위탁(제3자 제공)은 허용 범위예요. 마케팅 수신 동의는 하지 않아요.</li>
+            </ul>
+          </div>
+        </details>
+      </article>
+    </section>
+
     <!-- ================= 메일 ================= -->
     <section class="panel" id="panel-mail" role="tabpanel" aria-labelledby="tab-mail" data-panel="mail" tabindex="0">
       <article class="card">
@@ -733,12 +608,10 @@ details.chk .cnt{font-size:11px;font-weight:800;color:var(--ink3);font-variant-n
 
         <h3 style="font-size:12.5px;font-weight:800;margin:14px 0 0;color:var(--ink2)">오늘(12/16 수)의 정기 루틴</h3>
         <div class="kv">
-          <div class="kv-row"><span class="kv-k">08:00</span><span class="kv-v">KB 모닝코멘트·주요뉴스 <b>완료</b> — 증시 탭에 반영했어요</span></div>
-          <div class="kv-row"><span class="kv-k">09:00</span><span class="kv-v">인천 청약 확인 <b>예정</b> — 청약홈·LH·iH 인천 신규·정정 공고</span></div>
-          <div class="kv-row"><span class="kv-k">10:00</span><span class="kv-v">네이버페이 클릭 포인트 <b>예정</b> — 어제는 네이버 환경 차단으로 못 받았어요. 오늘 다시 시도</span></div>
-          <div class="kv-row"><span class="kv-k">10:30</span><span class="kv-v">쿠팡체험단 확인 <b>예정</b> — 10일 연속 미선정 중</span></div>
+          <div class="kv-row"><span class="kv-k">07:00</span><span class="kv-v">아침 브리핑 <b>완료</b></span></div>
+          <div class="kv-row"><span class="kv-k">09:00</span><span class="kv-v">인천 청약 확인 <b>완료</b> — 인천 신규·정정 0건</span></div>
+          <div class="kv-row"><span class="kv-k">10:30</span><span class="kv-v">쿠팡체험단 확인 <b>완료</b> — 11일 연속 미선정</span></div>
           <div class="kv-row"><span class="kv-k">13:00</span><span class="kv-v">경품 응모·발표 확인 <b>완료</b> — 누적 110건</span></div>
-          <div class="kv-row"><span class="kv-k">16:30</span><span class="kv-v">KB 장마감코멘트 <b>예정</b> — 증시 탭에 반영</span></div>
           <div class="kv-row"><span class="kv-k">매시간</span><span class="kv-v">사람인 새 공고 <b>감시 중</b> — 매시간 돌고 있어요 · 지금은 후보 <b>0건</b></span></div>
         </div>
       </article>
@@ -777,11 +650,10 @@ details.chk .cnt{font-size:11px;font-weight:800;color:var(--ink3);font-variant-n
         <p class="callout gray">청약 신청은 제가 하지 않아요. <b>미지원으로 정한 공고는 올리지 않습니다.</b> 지원할 공고를 정해 주시면 그 건의 자격·서류·일정을 자세히 확인해 드려요.</p>
       </article>
     </section>
-
   </main>
 
   <footer class="foot">
-    <p><b>띤띤</b>이 2026-12-16 08:05 기준으로 정리했어요.</p>
+    <p><b>띤띤</b>이 2026-12-16 13:30 기준으로 정리했어요.</p>
     <p>결제 · 입사지원 · 청약 신청 · 삭제는 직접 확인하신 뒤에만 진행해요. 개인정보 동의가 필요한 항목은 건너뛰어요.</p>
   </footer>
 </div>
@@ -854,7 +726,7 @@ details.chk .cnt{font-size:11px;font-weight:800;color:var(--ink3);font-variant-n
   }
 
   var hash = (location.hash || "").replace("#", "");
-  if (!show(hash || "stock", false)) show("stock", false);
+  if (!show(hash || "jobs", false)) show("jobs", false);
 
   /* ---------------- 체크리스트 (localStorage) ---------------- */
   var KEY = "hyejin-dashboard-checks-v1";
