@@ -15,7 +15,7 @@
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="default">
 <title>나의 하루 · 띤띤 대시보드</title>
-<meta name="description" content="내가 맡긴 일을 한눈에 — 채용, 쿠팡, 경품, 메일, 청약 (2026-12-17 13:40 기준)">
+<meta name="description" content="내가 맡긴 일을 한눈에 — 채용, 쿠팡, 경품, 루틴, 청약 (2026-12-17 13:40 기준)">
 <style>
 :root{
   --bg:#F7F4EC; --paper:#FFFEFB; --paper2:#FBF8F0;
@@ -279,7 +279,7 @@ details.chk .cnt{font-size:11px;font-weight:800;color:var(--ink3);font-variant-n
     <button class="tab is-active" role="tab" id="tab-jobs" aria-selected="true" aria-controls="panel-jobs" data-tab="jobs"><span class="em" aria-hidden="true">💼</span>채용<span class="cnt">12</span></button>
     <button class="tab" role="tab" id="tab-coupang" aria-selected="false" aria-controls="panel-coupang" data-tab="coupang"><span class="em" aria-hidden="true">🛒</span>쿠팡<span class="cnt">5</span></button>
     <button class="tab" role="tab" id="tab-gift" aria-selected="false" aria-controls="panel-gift" data-tab="gift"><span class="em" aria-hidden="true">🎁</span>경품<span class="cnt">120</span></button>
-    <button class="tab" role="tab" id="tab-mail" aria-selected="false" aria-controls="panel-mail" data-tab="mail"><span class="em" aria-hidden="true">📧</span>메일<span class="cnt">0</span></button>
+    <button class="tab" role="tab" id="tab-routine" aria-selected="false" aria-controls="panel-routine" data-tab="routine"><span class="em" aria-hidden="true">⏰</span>루틴<span class="cnt">5</span></button>
     <button class="tab" role="tab" id="tab-housing" aria-selected="false" aria-controls="panel-housing" data-tab="housing"><span class="em" aria-hidden="true">🏠</span>청약<span class="cnt">0</span></button>
   </nav>
 
@@ -769,41 +769,29 @@ details.chk .cnt{font-size:11px;font-weight:800;color:var(--ink3);font-variant-n
       </article>
     </section>
 
-    <!-- ================= 메일 ================= -->
-    <section class="panel" id="panel-mail" role="tabpanel" aria-labelledby="tab-mail" data-panel="mail" tabindex="0">
+    <!-- ================= 루틴 ================= -->
+    <section class="panel" id="panel-routine" role="tabpanel" aria-labelledby="tab-routine" data-panel="routine" tabindex="0">
       <article class="card">
         <div class="card-h">
           <div>
-            <p class="eyebrow">네이버 메일 · IMAP 연결</p>
-            <h2>메일 점검과 오늘 루틴<span class="small">12/17 07:00 아침 스캔 · 채용 회신·체험단 초대·경품 당첨 0건</span></h2>
+            <p class="eyebrow">정기 루틴 · 5개</p>
+            <h2>매일 돌아가는 정기 루틴<span class="small">아침 브리핑 · 인천 청약 · 쿠팡체험단 · 경품 응모 · 사람인 공고</span></h2>
           </div>
-          <span class="stamp">연결됨</span>
+          <span class="stamp">5개</span>
         </div>
 
-        <p class="callout gray" style="margin-top:0"><b>메일 10개 폴더를 모두 확인했어요</b> (12/17 06:45~06:52 · khj1**** 계정). 어제 06:50 이후 받은편지함(INBOX)에 새로 온 메일은 <b>4건</b>이고, 보낸편지함에서 직접 이메일 지원 <b>4통</b>을 확인했어요. 기다리던 <b>채용 회신·체험단 초대·경품 당첨은 0건</b>이에요.</p>
+        <p class="lead" style="margin-top:2px">오늘(12/17 목)은 <b>07:00 아침 브리핑</b> · <b>09:00 청약</b> · <b>10:30 쿠팡체험단</b> · <b>13:00 경품 응모</b>까지 모두 돌았고, 사람인 새 공고는 <b>매시간</b> 보고 있어요. 다음은 내일(12/18) <b>07:00 아침 브리핑</b>이에요.</p>
 
-        <h3 style="font-size:12.5px;font-weight:800;margin:13px 0 0;color:var(--ink2)">12/17 07:00 아침 스캔 결과</h3>
+        <h3 style="font-size:12.5px;font-weight:800;margin:13px 0 0;color:var(--ink2)">시간별로 하는 일</h3>
         <div class="kv">
-          <div class="kv-row"><span class="kv-k">주요 확인 메일</span><span class="kv-v"><b>과총 「2026년 올해의 10대 과학기술 뉴스」 투표 참여 감사 메일</b> (12/16 18:17) — 12/8 응모한 투표 관련 메일로 보여요. 본문이 비어 있어(HTML 전용) <b>당첨 여부는 이 메일만으로 확인되지 않아요</b></span></div>
-          <div class="kv-row"><span class="kv-k">사람인 알림</span><span class="kv-v"><b>(주)모닝인 「서무업무 채용」</b> (12/16 18:06) — 서울 송파구 잠실역 · 계약직 · 경력무관 · 마감 12/30. 인천 서해구 조건 밖이라 후보로 올리지 않았어요</span></div>
-          <div class="kv-row"><span class="kv-k">신규 메일</span><span class="kv-v"><b>4건</b> — 위 2건 + 광고 2건(잡코리아 AI추천 레터 12/16 20:30 · 넷플릭스 공개 예정작 안내 12/16 20:02). 조치 필요 없음</span></div>
-          <div class="kv-row"><span class="kv-k">보낸 메일</span><span class="kv-v"><b>직접 이메일 지원 4통</b> — 청라 센트럴에일린의뜰 경리대리(12/16 10:55 · 재지원) · 부평 e편한세상 그랑힐스 서무주임(11:13) · 가정하나3차아파트 경리대리(15:03) · 청라더리브티아모 경리대리(17:58). 모두 이력서 첨부</span></div>
-          <div class="kv-row"><span class="kv-k">채용·당첨</span><span class="kv-v"><b>모두 0건</b> — 지원 10건 회신 대기 · 쿠팡체험단 초대·경품 당첨 메일도 없어요</span></div>
-          <div class="kv-row"><span class="kv-k">참고</span><span class="kv-v">임시보관함에 센트럴에일린의뜰 <b>미발송 초안 1통</b>(12/16 10:50)이 남아 있어요 · 삭제함 8통은 광고·법정 안내·쿠팡 결제(18,000원) 알림</span></div>
-          <div class="kv-row"><span class="kv-k">JapanRefund</span><span class="kv-v">12/11 17:03 <b>"세관 확인 완료"</b> — 12/17 06:45까지 추가 메일 없음(송금 진행 중)</span></div>
-          <div class="kv-row"><span class="kv-k">다른 메일함</span><span class="kv-v">스팸·내게쓴·카페 등 나머지 메일함 <b>신규 0건</b> · 임시보관 1통(위 참고)</span></div>
+          <div class="kv-row"><span class="kv-k">07:00</span><span class="kv-v"><b>아침 브리핑</b> — 밤사이 쌓인 채용·청약·경품·쿠팡 소식과 오늘 챙길 일을 모아 전달</span></div>
+          <div class="kv-row"><span class="kv-k">09:00</span><span class="kv-v"><b>인천 청약 공고 확인</b> — 청약홈 · LH 청약플러스 · iH 새 공고와 정정 확인</span></div>
+          <div class="kv-row"><span class="kv-k">10:30</span><span class="kv-v"><b>쿠팡체험단 확인</b> — 선정 여부와 새 체험단 상품 확인</span></div>
+          <div class="kv-row"><span class="kv-k">13:00</span><span class="kv-v"><b>경품 응모 · 발표 확인</b> — 새 이벤트 응모와 당첨 발표 확인</span></div>
+          <div class="kv-row"><span class="kv-k">매시간</span><span class="kv-v"><b>사람인 새 공고</b> — 인천 서해구 경리·자금·출납·사무보조 공고 감시 (최근 확인 12/17 12:38 · 후보 <b class="up">2건</b>)</span></div>
         </div>
 
-        <p class="callout gray"><b>IMAP 연결</b>로 읽고 있어요. 2단계 인증은 켜 둔 상태이고 앱 비밀번호(Pickle)로 연결했어요. 메일은 읽기만 하고 읽음·삭제·이동은 하지 않아요.</p>
-
-        <h3 style="font-size:12.5px;font-weight:800;margin:14px 0 0;color:var(--ink2)">오늘(12/17 목)의 정기 루틴</h3>
-        <div class="kv">
-          <div class="kv-row"><span class="kv-k">07:00</span><span class="kv-v">아침 브리핑 <b>예정</b></span></div>
-          <div class="kv-row"><span class="kv-k">09:00</span><span class="kv-v">인천 청약 확인 <b>예정</b></span></div>
-          <div class="kv-row"><span class="kv-k">10:30</span><span class="kv-v">쿠팡체험단 확인 <b>예정</b></span></div>
-          <div class="kv-row"><span class="kv-k">13:00</span><span class="kv-v">경품 응모·발표 확인 <b>예정</b></span></div>
-          <div class="kv-row"><span class="kv-k">매시간</span><span class="kv-v">사람인 새 공고 <b>감시 중</b> — 최근 확인 12/17 12:38 · 후보 <b class="up">2건</b>(더인엔터테인먼트·국민소방 · 채용 탭)</span></div>
-        </div>
+        <p class="callout gray">이메일함 확인은 <b>12/17부터 하지 않아요.</b> 메일을 읽거나 스캔하지 않고 위 5개 루틴만 돌아가요.</p>
       </article>
     </section>
 
